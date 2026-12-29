@@ -4,26 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Heela Labs · هیله — Open language research and technology</title>
-<meta name="description" content="Discover language resources for Pakistan, starting with Pashto. Find datasets, software, models and research papers.">
+<meta name="description" content="Explore Pashto, Punjabi, Sindhi, Saraiki, Urdu and Balochi resources. Find datasets, software, models and research papers.">
 <link rel="icon" href="loop.svg">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="languages.js" defer></script>
-<script src="catalog.js" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="catalog.js?v=3" defer></script>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="loop.svg" width="54" height="44" alt="">Heela Labs</a>
-<nav><a data-key="pashto" href="#pashto">Pashto</a><a data-key="about" href="#about">About</a><a data-key="contribute" href="#contribute">Contribute</a><a href="https://github.com/HeelaLabs">GitHub ↗</a></nav>
-<select id="language" aria-label="Language · ژبه · زبان" hidden>
-<option lang="en" value="en">English</option>
-<option lang="ps" value="ps">پښتو</option>
-<option lang="ur" value="ur">اردو</option>
-</select></header>
+<nav><a href="#catalog">Catalogs</a><a data-key="pashto" href="#pashto">Pashto</a><a data-key="about" href="#about">About</a><a data-key="contribute" href="#contribute">Contribute</a><a href="https://github.com/HeelaLabs">GitHub ↗</a></nav>
+</header>
 <main>
 <section class="hero">
 <div><div class="label" data-key="mission">Open language research · Pakistan</div>
 <h1 data-key="headline">Every language<br>has a <em>future.</em></h1>
 <p data-key="intro">We help people find datasets, software and research for the languages of Pakistan. We started with our own mother tongue, Pashto.</p>
-<a data-key="explore" class="button" href="#pashto">Explore our work ↓</a></div>
+<a data-key="explore" class="button" href="#catalog">Explore six languages ↓</a></div>
 <svg viewBox="0 0 500 450" role="img" aria-label="هیله, hope in Pashto, above layers of mountain ridges">
 <defs><clipPath id="arch"><path d="M20 440V237a230 230 0 0 1 460 0v203Z"/></clipPath>
 <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V6" stroke="#faf9f5" opacity=".32" stroke-width="2"/></pattern></defs>
@@ -36,6 +31,29 @@
 <path fill="#104e53" d="M0 277L42 289L116 334L176 342L258 365L339 328L465 306L500 285V450H0Z"/>
 <path fill="#102a43" d="M0 390L76 372L165 392L260 382L374 350L437 354L500 328V450H0Z"/>
 <path d="M0 314Q145 414 275 387T500 347 M0 323Q145 423 275 396T500 356 M0 332Q145 432 275 405T500 365 M0 341Q145 441 275 414T500 374 M0 350Q145 450 275 423T500 383 M0 359Q145 459 275 432T500 392 M0 368Q145 468 275 441T500 401" fill="none" stroke="#faf9f5" opacity=".32"/></g></svg>
+</section>
+<section id="catalog">
+<div class="label">Language catalogs</div>
+<h2>Explore six languages</h2>
+<div class="directory">
+<a href="https://musawer1214.github.io/pashto-language-resources/" data-lang="pashto"><strong>Pashto ↗</strong><span>Open catalog</span></a>
+<a href="/punjabi-language-resources/" data-lang="punjabi"><strong>Punjabi ↗</strong><span>Open catalog</span></a>
+<a href="/sindhi-language-resources/" data-lang="sindhi"><strong>Sindhi ↗</strong><span>Open catalog</span></a>
+<a href="/saraiki-language-resources/" data-lang="saraiki"><strong>Saraiki ↗</strong><span>Open catalog</span></a>
+<a href="/urdu-language-resources/" data-lang="urdu"><strong>Urdu ↗</strong><span>Open catalog</span></a>
+<a href="/balochi-language-resources/" data-lang="balochi"><strong>Balochi ↗</strong><span>Open catalog</span></a>
+</div>
+<h3>Search across catalogs</h3>
+<div class="filters">
+<input id="query" aria-label="Search by title, source or license" placeholder="Search titles, sources or licenses" type="search" dir="auto">
+<select id="collection" aria-label="Language"><option value="">All languages</option></select>
+<select id="kind" aria-label="Resource type"><option value="">All types</option></select>
+<button id="reset">Reset</button>
+</div>
+<p id="progress" role="status">Loading catalog entries…</p>
+<div id="results"></div>
+<button id="more" hidden>Show more</button>
+<p class="note">Entries are selected automatically. Check the original source for language coverage and reuse rights. Dates refer to publication or repository creation when available.</p>
 </section>
 <section id="pashto">
 <div class="label" data-key="flagship">Founding &amp; flagship project</div>
@@ -51,10 +69,10 @@
 <p data-key="history">Heela <bdi lang="ps">هیله</bdi> means hope. Musawer Hussain, a native Pashto speaker from Orakzai, Pakistan, founded Heela Labs after bringing scattered Pashto resources together in one catalog.</p>
 <p data-key="independence">Pashto Language Resources remains independently owned and maintained. We read its public indexes and send visitors directly to the original project.</p>
 <a data-key="affiliation" href="https://github.com/HeelaLabs/.github/blob/main/FLAGSHIP.md">How the affiliation works ↗</a></section>
-<section id="contribute"><div class="label" data-key="contribute">Contribute</div><h2 data-key="check">Check one resource</h2>
-<p data-key="example">Know a dataset well? Tell us how many hours of Pashto speech it contains, which scripts it covers or where the publisher explains its license.</p>
+<section id="contribute"><div class="label" data-key="contribute">Contribute</div><h2 data-key="check">Improve a catalog</h2>
+<p data-key="example">Know a dataset well? Share its speech hours, writing systems or license details. Choose the language below to report an issue or suggest a resource.</p>
 <p data-key="instructions">Include the public source and the relevant section. You can write in Pashto, Urdu or English.</p>
-<div class="links"><a data-key="correct" href="https://github.com/Musawer1214/pashto-language-resources/issues/new?template=catalog_correction.yml">Correct an entry ↗</a><a data-key="suggest" href="https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md">Suggest a resource ↗</a></div></section>
+<div class="links"><a data-key="correct" href="https://github.com/Musawer1214/pashto-language-resources/issues/new?template=catalog_correction.yml">Correct a Pashto entry ↗</a><a data-key="suggest" href="https://github.com/Musawer1214/pashto-language-resources/issues/new?template=resource_addition.md">Suggest a Pashto resource ↗</a><a href="https://github.com/HeelaLabs/punjabi-language-resources/issues/new">Punjabi ↗</a><a href="https://github.com/HeelaLabs/sindhi-language-resources/issues/new">Sindhi ↗</a><a href="https://github.com/HeelaLabs/saraiki-language-resources/issues/new">Saraiki ↗</a><a href="https://github.com/HeelaLabs/urdu-language-resources/issues/new">Urdu ↗</a><a href="https://github.com/HeelaLabs/balochi-language-resources/issues/new">Balochi ↗</a></div></section>
 </div></main>
 <footer><strong>Heela Labs · <bdi lang="ps">هیله</bdi></strong><nav><a data-key="charter" href="https://github.com/HeelaLabs/.github/blob/main/CHARTER.md">Charter</a><a data-key="governance" href="https://github.com/HeelaLabs/.github/blob/main/GOVERNANCE.md">Governance</a><a data-key="roadmap" href="https://github.com/HeelaLabs/.github/blob/main/ROADMAP.md">Roadmap</a></nav></footer>
 </body></html>
