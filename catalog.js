@@ -22,7 +22,7 @@ function options(id,values){
 }
 function fields(r){
  const m=r.metadata;
- return {Language:cap(r.language),Type:r.type,Date:r.date,License:r.license,
+ return {Language:cap(r.language),Type:r.type,Date:r.date,License:r.license,"License source":r.license_source,
   Tasks:r.topics,Formats:m.formats,Examples:r.examples,"Collection hours":r.collection_hours,
   "Model card result":r.performance,"Hardware note":r.hardware,"Base models":m.base_models,
   "Link check":r.link.status+" · "+(r.link.checked?.slice(0,10)||"not yet checked"),

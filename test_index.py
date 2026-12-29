@@ -31,3 +31,9 @@ class Snapshot(unittest.TestCase):
             self.assertTrue(study["results"])
             for r in study["results"]:
                 self.assertTrue({"wer","cer","model"}<=r.keys())
+
+    def test_head_false_positive(self):
+        from unittest.mock import patch, MagicMock
+        with patch.object(b,"urlopen",side_effect=[b.HTTPError("https://doi.org/example",404,"",{},None), MagicMock()]) as mock:
+            self.assertEqual(b.check("https://doi.org/example")[1]["status"],"reachable")
+            self.assertEqual([c.args[0].method for c in mock.call_args_list],["HEAD","GET"])

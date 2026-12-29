@@ -60,15 +60,27 @@ def collect(lang):
     except (OSError,KeyError,ValueError):health["history_error"]=True
     return rows,health
 
-def check(url):
+def check(url,method="HEAD"):
     status="unknown"
     try:
-        with urlopen(Request(url,method="HEAD",headers={"User-Agent":"HeelaLabs-Catalog/2"}),timeout=7):
+        with urlopen(Request(url,method=method,headers={"User-Agent":"HeelaLabs-Catalog/2"}),timeout=7):
             status="reachable"
     except HTTPError as e:
+        if method=="HEAD" and e.code in (404,405,410,501):
+            return check(url,"GET")
         status={404:"not found",410:"gone",401:"restricted",403:"restricted",429:"rate limited"}.get(e.code,"unconfirmed")
     except (ValueError,OSError):pass
     return url,dict(status=status,checked=NOW)
+
+def github_license(url):
+    try:
+        result=get("https://api.github.com/repos/"+url.split("github.com/",1)[1])
+        spdx=(result.get("license") or {}).get("spdx_id")
+        if spdx and spdx not in ("NOASSERTION","NONE"):
+            return url,{"checked":NOW,"license":spdx}
+    except (ValueError,OSError):
+        pass
+    return url,{"checked":NOW}
 
 def hydrate(url):
     result={"checked":NOW}
@@ -112,6 +124,12 @@ def gather():
         targets=[u for u in urls if re.fullmatch(r"https://huggingface.co/(?:datasets/)?[\w.-]+/[\w.-]+",u)]
         targets.sort(key=lambda u:(cards.get(u,{}).get("checked",""),"datasets/" in u))
         cards.update(pool.map(hydrate,targets[:48]))
+        licenses=load("licenses.json",{})
+        repos={r["url"] for r in records if not r.get("license") and re.fullmatch(
+            r"https://github.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+",r["url"])}
+        missing=sorted(repos,key=lambda u:licenses.get(u,{}).get("checked",""))
+        licenses.update(pool.map(github_license,missing[:12]))
+        save("licenses.json",{u:licenses[u] for u in sorted(repos) if u in licenses})
         save("cards.json",{u:cards[u] for u in targets if u in cards})
     for l,h in health.items():
         if h.get("stale") or h.get("history_error") or h.get("latest",{}).get("conclusion")!="success":
@@ -133,6 +151,7 @@ def enrich():
     rows=data["resources"]
     links=load("links.json",{})
     cards=load("cards.json",{})
+    licenses=load("licenses.json",{})
     titles=Counter(key(r) for r in rows)
     urls=Counter(r["url"].lower().rstrip("/") for r in rows)
     for r in rows:
@@ -142,8 +161,8 @@ def enrich():
         r["link"]=links.get(u,{"status":"pending"})
         license=r.get("license")
         if str(license).lower() in ("none","unknown","other","unspecified","noassertion",""):
-            r["license"]=card.get("license")
-            if r["license"]:r["license_source"]="Publisher README"
+            r["license"]=card.get("license") or licenses.get(u,{}).get("license")
+            if r["license"]:r["license_source"]="GitHub SPDX" if u in licenses else "Publisher README"
         r["signals"]=[]
         if r["license"]:
             r["license"]=r["license"].strip().lower()
@@ -169,7 +188,7 @@ def enrich():
     save("resources.json",data)
     fields="language type title url date license tasks scripts examples collection_hours performance hardware signals".split()
     with (OUT/"resources.csv").open("w",encoding="utf-8-sig",newline="") as f:
-        writer=csv.writer(f)
+        writer=csv.writer(f,lineterminator=chr(10))
         writer.writerow(fields)
         for r in rows:
             line=[]
