@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalog API · Heela Labs</title><link rel="stylesheet" href="../style.css?v=4">
+<style>main{max-width:760px;margin:45px auto;overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#e6efe9;padding:16px}h1{font-size:46px}h2{font-size:30px}</style>
+<main><a href="../">← Resource explorer</a>
+<h1>Catalog API v1</h1>
+<p>Read-only snapshots from six public catalogs. No key required. Fetch once per day and filter locally. The refresh is scheduled for 07:43 UTC.</p>
+<h2>Downloads</h2>
+<ul><li><a href="v1/resources.json">GET /api/v1/resources.json</a> · generated (UTC), count and resources</li>
+<li><a href="v1/resources.csv">GET /api/v1/resources.csv</a> · selected fields for spreadsheets</li>
+<li><a href="v1/health.json">GET /api/v1/health.json</a> · source reads, last completed workflow and scheduled runs where available</li>
+<li><a href="v1/links.json">GET /api/v1/links.json</a> · link checks by URL</li>
+<li><a href="v1/studies.json">GET /api/v1/studies.json</a> · published Pashto evaluations and citations</li></ul>
+<h2>Find Urdu models in Python</h2>
+<pre>import json
+from urllib.request import urlopen
+
+base = "https://heelalabs.github.io/api/v1/"
+with urlopen(base + "resources.json") as response:
+    data = json.load(response)
+for row in data["resources"]:
+    if row["language"] == "urdu" and row["type"] == "model":
+        print(row["title"], row["url"])</pre>
+<h2>Interpret the fields</h2>
+<p>Each entry has a language, type, title and original source URL. Dates describe publication or repository creation with source precision. Metadata varies by provider. Missing or null values mean unknown. Examples are rows. Collection hours are inferred from titles or summaries and may cover multiple languages.</p>
+<p>Signals describe evidence, not quality scores. Matches on titles, URLs or derivative keywords can include distinct works. Performance and hardware notes are excerpts from public model cards. Check the original for evaluation and runtime conditions. Licenses apply at the source.</p>
+<p>The health feed marks reused snapshots as stale. Links are sampled in rotation using HTTP HEAD on selected public hosts. Restricted or failed checks can reflect provider policies. Catalog entries are never removed by this check.</p></main></html>

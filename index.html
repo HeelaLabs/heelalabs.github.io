@@ -6,20 +6,19 @@
 <title>Heela Labs · هیله — Open language research and technology</title>
 <meta name="description" content="Explore Pashto, Punjabi, Sindhi, Saraiki, Urdu and Balochi resources. Find datasets, software, models and research papers.">
 <link rel="icon" href="loop.svg">
-<link rel="stylesheet" href="style.css?v=3">
-<script src="catalog.js?v=3" defer></script>
+<link rel="stylesheet" href="style.css?v=4">
+<script src="catalog.js?v=4" defer></script>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="loop.svg" width="54" height="44" alt="">Heela Labs</a>
-<nav><a href="#catalog">Catalogs</a><a data-key="pashto" href="#pashto">Pashto</a><a data-key="about" href="#about">About</a><a data-key="contribute" href="#contribute">Contribute</a><a href="https://github.com/HeelaLabs">GitHub ↗</a></nav>
+<nav><a href="#catalog">Explore</a><a href="#languages">Languages</a><a href="#health">Health</a><a data-key="pashto" href="#pashto">Pashto</a><a data-key="contribute" href="#contribute">Contribute</a><a href="https://github.com/HeelaLabs">GitHub ↗</a></nav>
 </header>
 <main>
-<section class="hero">
-<div><div class="label" data-key="mission">Open language research · Pakistan</div>
-<h1 data-key="headline">Every language<br>has a <em>future.</em></h1>
-<p data-key="intro">We help people find datasets, software and research for the languages of Pakistan. We started with our own mother tongue, Pashto.</p>
-<a data-key="explore" class="button" href="#catalog">Explore six languages ↓</a></div>
-<svg viewBox="0 0 500 450" role="img" aria-label="هیله, hope in Pashto, above layers of mountain ridges">
+<section class="intro" id="catalog"><div>
+<div class="label">Language resources · Pakistan</div>
+<h1>Find data, models<br>and <em>research.</em></h1>
+<p>Search six language catalogs in one place. Open the original source or compare up to three entries.</p>
+</div><svg viewBox="0 0 500 450" role="img" aria-label="هیله, hope in Pashto, above layers of mountain ridges">
 <defs><clipPath id="arch"><path d="M20 440V237a230 230 0 0 1 460 0v203Z"/></clipPath>
 <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V6" stroke="#faf9f5" opacity=".32" stroke-width="2"/></pattern></defs>
 <g clip-path="url(#arch)"><rect width="500" height="450" fill="#e2ebe2"/>
@@ -30,12 +29,35 @@
 <path fill="url(#lines)" d="M272 320L360 277L404 273L500 214V450H0Z"/>
 <path fill="#104e53" d="M0 277L42 289L116 334L176 342L258 365L339 328L465 306L500 285V450H0Z"/>
 <path fill="#102a43" d="M0 390L76 372L165 392L260 382L374 350L437 354L500 328V450H0Z"/>
-<path d="M0 314Q145 414 275 387T500 347 M0 323Q145 423 275 396T500 356 M0 332Q145 432 275 405T500 365 M0 341Q145 441 275 414T500 374 M0 350Q145 450 275 423T500 383 M0 359Q145 459 275 432T500 392 M0 368Q145 468 275 441T500 401" fill="none" stroke="#faf9f5" opacity=".32"/></g></svg>
+<path d="M0 314Q145 414 275 387T500 347 M0 323Q145 423 275 396T500 356 M0 332Q145 432 275 405T500 365 M0 341Q145 441 275 414T500 374 M0 350Q145 450 275 423T500 383 M0 359Q145 459 275 432T500 392 M0 368Q145 468 275 441T500 401" fill="none" stroke="#faf9f5" opacity=".32"/></g></svg></section>
+<section aria-label="Resource explorer">
+<div class="filters">
+<input id="query" type="search" dir="auto" aria-label="Search resources" placeholder="Search titles, tasks or authors">
+<select id="collection" aria-label="Language"><option value="">All languages</option></select>
+<select id="kind" aria-label="Type"><option value="">All types</option></select>
+<button id="reset">Reset</button></div>
+<div id="quick">Try <button>Speech recognition</button><button>OCR</button><button>Translation</button></div>
+<details id="advanced"><summary>More filters</summary>
+<div class="grid">
+<label>Task<select id="task"><option value="">All tasks</option></select></label>
+<label>License<select id="license"><option value="">All licenses</option><option value="listed">License listed</option></select></label>
+<label>Year<select id="year"><option value="">Any year</option></select></label>
+<label>File format<select id="format"><option value="">Any format</option></select></label>
+<label>Minimum examples<input type="number" min="0" id="size" placeholder="Dataset rows"></label>
+<label>Minimum audio hours<input type="number" min="0" step="any" id="hours" placeholder="Whole collection"></label>
+<label>Evidence<select id="signal"><option value="">Any evidence</option></select></label>
+<label>Link check<select id="link"><option value="">Any status</option></select></label>
+</div><small>Size filters exclude unknown values. Audio totals may include other languages.</small></details>
+<div class="bar"><span id="progress" role="status">Loading catalog…</span>
+<select id="sort" aria-label="Order"><option value="">Best match</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="az">Title A–Z</option></select>
+<button hidden id="compare"></button></div>
+<dialog><button id="close">Close</button><h2>Compare entries</h2><p class="note">Publisher scores can use different units and test sets. Check each source before comparing results.</p><div id="comparison"></div></dialog>
+<div id="results"></div><button id="more" hidden>Show more</button>
+<details id="timeline"><summary>Publication timeline</summary><p>Paper publication years and repository creation years for the current results.</p><div></div></details>
+<details id="studies"><summary>Published model evaluations</summary><p>Compare results within one study only. Lower word and character error rates are better. Scores are reported by the authors.</p></details>
+<p class="note">Automatically indexed. Verify usage rights at the source. Download the full index in <a href="api/v1/resources.csv">CSV</a> or <a href="api/v1/resources.json">JSON</a> · <a href="api/">API guide</a></p>
 </section>
-<section id="catalog">
-<div class="label">Language catalogs</div>
-<h2>Explore six languages</h2>
-<div class="directory">
+<section id="languages"><h2>Language catalogs</h2><div class="directory">
 <a href="https://musawer1214.github.io/pashto-language-resources/" data-lang="pashto"><strong>Pashto ↗</strong><span>Open catalog</span></a>
 <a href="/punjabi-language-resources/" data-lang="punjabi"><strong>Punjabi ↗</strong><span>Open catalog</span></a>
 <a href="/sindhi-language-resources/" data-lang="sindhi"><strong>Sindhi ↗</strong><span>Open catalog</span></a>
@@ -43,17 +65,6 @@
 <a href="/urdu-language-resources/" data-lang="urdu"><strong>Urdu ↗</strong><span>Open catalog</span></a>
 <a href="/balochi-language-resources/" data-lang="balochi"><strong>Balochi ↗</strong><span>Open catalog</span></a>
 </div>
-<h3>Search across catalogs</h3>
-<div class="filters">
-<input id="query" aria-label="Search by title, source or license" placeholder="Search titles, sources or licenses" type="search" dir="auto">
-<select id="collection" aria-label="Language"><option value="">All languages</option></select>
-<select id="kind" aria-label="Resource type"><option value="">All types</option></select>
-<button id="reset">Reset</button>
-</div>
-<p id="progress" role="status">Loading catalog entries…</p>
-<div id="results"></div>
-<button id="more" hidden>Show more</button>
-<p class="note">Entries are selected automatically. Check the original source for language coverage and reuse rights. Dates refer to publication or repository creation when available.</p>
 </section>
 <section id="pashto">
 <div class="label" data-key="flagship">Founding &amp; flagship project</div>
@@ -64,6 +75,8 @@
 <small data-key="fallback" id="status" role="status">Counts are available on the independent Pashto hub.</small>
 <a data-key="health" class="health" href="https://musawer1214.github.io/pashto-language-resources/#health">Inspect catalog health ↗</a>
 </section>
+<section id="health"><h2>Catalog health</h2><p id="updated"></p><div id="monitor"></div>
+<p class="note">Times in UTC. Link checks rotate daily. A restricted or inconclusive response may still open in your browser. Similar titles and shared links are clues, not proof of duplication.</p></section>
 <div class="columns">
 <section id="about"><div class="label" data-key="story">Our story</div><h2 data-key="hope">Hope, in Pashto</h2>
 <p data-key="history">Heela <bdi lang="ps">هیله</bdi> means hope. Musawer Hussain, a native Pashto speaker from Orakzai, Pakistan, founded Heela Labs after bringing scattered Pashto resources together in one catalog.</p>

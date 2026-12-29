@@ -1,0 +1,32 @@
+name: Refresh explorer
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 7 * * *'
+permissions:
+  contents: write
+  pages: write
+concurrency: explorer-refresh
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - run: python3 build.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          python3 -m unittest -v
+          node --check catalog.js
+      - name: Publish validated snapshot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add api/v1
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh six-language resource index and health report"
+            git push origin HEAD:main
+          fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
