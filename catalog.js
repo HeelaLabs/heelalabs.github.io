@@ -15,13 +15,13 @@ async function counts() {
   if (tech.generated_on !== papers.generated_on) throw Error("Update in progress");
   const total = tech.count + papers.count;
   if (new Set([...tech.resources,...papers.resources].map(r=>r.id)).size !== total) throw Error("Duplicate records");
-  const date = new Intl.DateTimeFormat("en-GB",{dateStyle:"long",timeZone:"UTC"}).format(new Date(tech.generated_on));
+  const date = new Intl.DateTimeFormat(locale,{dateStyle:"long",timeZone:"UTC"}).format(new Date(tech.generated_on));
   for (const [key,value] of Object.entries({total,tech:tech.count,papers:papers.count})) {
-    document.getElementById(key).textContent = value.toLocaleString("en");
+    document.getElementById(key).textContent = value.toLocaleString(locale);
   }
-  document.getElementById("status").textContent = "Pashto catalog · " + date;
+  document.getElementById("status").textContent = (copy?.catalog ?? "Pashto catalog") + " · " + date;
   document.getElementById("stats").hidden = false;
 }
 counts().catch(() => {
-  document.getElementById("status").textContent = "Live counts unavailable. Visit the Pashto hub for the latest records.";
+  document.getElementById("status").textContent = copy?.offline ?? "Live counts unavailable. Visit the Pashto hub for the latest records.";
 });

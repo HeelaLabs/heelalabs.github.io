@@ -28,7 +28,7 @@ h2 bdi{margin-inline:10px;font-size:.85em}
 .links{margin:25px 0}
 #stats:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:15px;border-block:1px solid #496075;padding:23px 0;margin:32px 0 18px}
 #stats strong{display:block;font:42px Georgia,serif;color:#f0c468}
-small,.health{font-size:14px;display:inline-block;margin-right:16px}
+small,.health{font-size:14px;display:inline-block;margin-inline-end:16px}
 .columns{align-items:start;grid-template-columns:1fr 1fr;padding:75px 0;gap:7%}
 .columns h2{font-size:40px}
 footer{border-top:1px solid #ced8d5;border-bottom:none}
@@ -40,4 +40,19 @@ header,footer{padding:16px 0}nav{gap:15px;font-size:14px}
 #stats:not([hidden]){grid-template-columns:1fr;gap:8px}
 #stats strong{display:inline-block;font-size:26px;min-width:70px}
 .links{gap:14px 22px}
+}
+#language{font:600 16px/1.6 "Segoe UI",Tahoma,sans-serif;background:transparent;color:inherit;border:1px solid #a4b1bd;border-radius:5px;padding:8px 10px;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid #c88319;outline-offset:4px}
+.brand{direction:ltr}
+[dir=rtl] body{font:18px/1.95 "Segoe UI",Tahoma,sans-serif}
+[dir=rtl] :is(h1,h2,.label){font-family:"Segoe UI",Tahoma,sans-serif;letter-spacing:0;line-height:1.55;font-weight:650}
+[dir=rtl] h1{font-size:clamp(40px,5.3vw,72px)}
+[dir=rtl] em{font-style:normal;display:block}
+[dir=rtl] .label{font-size:17px}
+@media(max-width:850px){
+ header nav{order:3;width:100%;justify-content:space-between;gap:6px}
+ nav a{padding-block:6px}
+ .brand{font-size:22px;gap:6px}
+ .brand img{width:42px}
+ header{column-gap:6px}
 }
