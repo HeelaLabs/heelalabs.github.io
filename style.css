@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1160px,90%);background:#faf9f5;color:#102a43;font:17px/1.6 "Segoe UI",Arial,sans-serif}
+header,footer,nav,.links,.brand{display:flex;align-items:center;flex-wrap:wrap;gap:12px 26px}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid #ced8d5}
+.brand{font-size:26px;letter-spacing:-1px;gap:12px}
+a{color:inherit;font-weight:600;text-underline-offset:5px}
+nav a,.brand{text-decoration:none}
+nav{font-size:16px}
+a:hover{color:#087463;text-decoration:underline}
+.hero,.columns{display:grid;grid-template-columns:1.2fr 1fr;gap:5%;align-items:center}
+.hero{padding:54px 0 64px}
+.hero svg{width:100%;display:block}
+.label{font:700 13px/1.5 "Segoe UI",sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#086956}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.03;letter-spacing:-.045em;margin:22px 0}
+h1{font-size:clamp(48px,6.6vw,89px)}
+em{color:#087463}
+h2{font-size:clamp(34px,4vw,56px)}
+p{max-width:54ch;color:#395065}
+.hero p{max-width:46ch;font-size:19px}
+.button{display:inline-block;padding:13px 22px;background:#102a43;color:white;text-decoration:none;border-radius:5px;margin-top:10px}
+.button:hover{background:#087463;color:white}
+#pashto{padding:clamp(24px,5vw,62px);background:#102a43;color:#faf9f5;border-radius:8px}
+#pashto .label{color:#e5b454}
+#pashto p{color:#dce5eb;max-width:64ch}
+#pashto a:hover{color:#f0c468}
+bdi{font-family:"Segoe UI",Tahoma,sans-serif;letter-spacing:0}
+h2 bdi{margin-inline:10px;font-size:.85em}
+.links{margin:25px 0}
+#stats:not([hidden]){display:grid;grid-template-columns:repeat(3,1fr);gap:15px;border-block:1px solid #496075;padding:23px 0;margin:32px 0 18px}
+#stats strong{display:block;font:42px Georgia,serif;color:#f0c468}
+small,.health{font-size:14px;display:inline-block;margin-right:16px}
+.columns{align-items:start;grid-template-columns:1fr 1fr;padding:75px 0;gap:7%}
+.columns h2{font-size:40px}
+footer{border-top:1px solid #ced8d5;border-bottom:none}
+@media(max-width:760px){
+header,footer{padding:16px 0}nav{gap:15px;font-size:14px}
+.hero,.columns{grid-template-columns:1fr;gap:32px;padding:40px 0}
+.hero svg{width:min(80%,355px);margin:auto}h1{font-size:clamp(40px,11.5vw,72px)}
+.hero p{font-size:17px}h2 bdi{display:block;margin:16px 0}
+#stats:not([hidden]){grid-template-columns:1fr;gap:8px}
+#stats strong{display:inline-block;font-size:26px;min-width:70px}
+.links{gap:14px 22px}
+}
