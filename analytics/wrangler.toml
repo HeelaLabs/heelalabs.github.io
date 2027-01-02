@@ -1,0 +1,8 @@
+name = "heela-catalog-events"
+main = "worker.mjs"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[[analytics_engine_datasets]]
+binding = "EVENTS"
+dataset = "heela_catalog"

@@ -15,6 +15,11 @@ function anchor(url,title){
  a.dir="auto";
  return a;
 }
+function resourceLink(r,title){
+ const link=anchor(r.url,title);
+ link.dataset.resourceLanguage=r.language;
+ return link;
+}
 function options(id,values){
  for(const v of [...new Set(values.filter(Boolean))].sort((a,b)=>id==="year"?b.localeCompare(a):a.localeCompare(b))){
   $(id).add(new Option(cap(v),v));
@@ -39,7 +44,7 @@ function syncSelection(){
 }
 function card(r){
  const el=node("article");
- const title=anchor(r.url,r.title+"\u00a0↗");
+ const title=resourceLink(r,r.title+"\u00a0↗");
  const pick=node("label"," Compare");
  const box=node("input");
  box.type="checkbox";box.value=r.index;
@@ -64,7 +69,7 @@ $("compare").onclick=()=>{
  const table=node("table"),tr=node("tr");
  tr.append(node("th","Resource"));
  for(const r of selected){
-  const th=node("th");th.append(anchor(r.url,r.title));tr.append(th);
+  const th=node("th");th.append(resourceLink(r,r.title));tr.append(th);
  }
  table.append(tr);
  for(const k of Object.keys(fields([...selected][0]))){
