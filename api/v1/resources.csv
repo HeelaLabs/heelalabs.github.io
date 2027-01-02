@@ -11,7 +11,7 @@ pashto,benchmark,FLORES-200 Pashto Benchmark,https://github.com/facebookresearch
 pashto,dataset,99 Hours Pashto Spontaneous Dialogue Smartphone Speech Dataset,https://huggingface.co/datasets/Nexdata/99_Hours_Pashto_Spontaneous_Dialogue_Smartphone_speech_dataset,,cc-by-nc-nd-4.0,asr,,,99.0,,,License listed | Language evidence
 pashto,dataset,Zirak-AI PashtoOCR,https://huggingface.co/datasets/zirak-ai/PashtoOCR,2025-04-22,mit,ocr | nlp,,10000,,,,License listed | Language evidence | Link responded
 pashto,dataset,Pashto Wikipedia Corpus,https://huggingface.co/datasets/ihanif/pashto-wikipedia-corpus,2024-07-21,cc-by-sa-4.0,nlp,,,,,,License listed | Language evidence
-pashto,model,wav2vec2 XLS-R 300M Pashto,https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto,2022-12-14,apache-2.0,asr,,,,Wer: 51.59,,License listed | Language evidence | Base model listed
+pashto,model,wav2vec2 XLS-R 300M Pashto,https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto,2022-12-14,apache-2.0,asr,,,,Wer: 51.59,,License listed | Language evidence | Link responded | Base model listed
 pashto,model,Whisper Medium Pashto,https://huggingface.co/ihanif/whisper-medium-pashto,2022-12-09,apache-2.0,asr,,,,Wer: 50.5448,,License listed | Language evidence | Link responded | Base model listed
 pashto,project,Pashto ASR V3 Space,https://huggingface.co/spaces/ihanif/pashto-asr-v3,2024-06-25,,asr | demo,,,,,,Language evidence | Link responded
 pashto,project,Pashto to English Dictionary Space,https://huggingface.co/spaces/EngrAamirBangash/Pashto2English-Dictionary,2024-12-11,,dictionary | translation | demo,,,,,,Language evidence | Link responded
@@ -27,11 +27,11 @@ pashto,dataset,adnankhan769/proper_dataset_english_2_pashto,https://huggingface.
 pashto,dataset,ihanif/pashto_asr_wer,https://huggingface.co/datasets/ihanif/pashto_asr_wer,2024-10-15,,asr,,,,,,Language evidence
 pashto,dataset,ihanif/pashto_speech_ds,https://huggingface.co/datasets/ihanif/pashto_speech_ds,,,asr,,,,,,Language evidence
 pashto,dataset,ihanif/pashto_speech_parquet_10k,https://huggingface.co/datasets/ihanif/pashto_speech_parquet_10k,,,asr,,,,,,Language evidence
-pashto,dataset,saillab/alpaca_pashto_taco,https://huggingface.co/datasets/saillab/alpaca_pashto_taco,2024-06-04,,llm,,,,,,Language evidence
+pashto,dataset,saillab/alpaca_pashto_taco,https://huggingface.co/datasets/saillab/alpaca_pashto_taco,2024-06-04,,llm,,,,,,Language evidence | Link responded
 pashto,dataset,SherwinDesouza/pashto-common-voice-20,https://huggingface.co/datasets/SherwinDesouza/pashto-common-voice-20,2025-03-13,,nlp,,49906,,,,Language evidence
 pashto,dataset,tasal9/ZamAI_Pashto_Dataset,https://huggingface.co/datasets/tasal9/ZamAI_Pashto_Dataset,2025-06-23,cc-by-nd-4.0,nlp,,,,,,License listed | Language evidence
 pashto,model,ihanif/pashto-asr-base,https://huggingface.co/ihanif/pashto-asr-base,2023-01-19,apache-2.0,asr,,,,Wer: 59.6482,,License listed | Language evidence | Link responded
-pashto,model,ihanif/wav2vec2-xls-r-300m-pashto-lm,https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto-lm,2022-12-21,apache-2.0,asr,,,,Wer: 0.5159,,License listed | Language evidence
+pashto,model,ihanif/wav2vec2-xls-r-300m-pashto-lm,https://huggingface.co/ihanif/wav2vec2-xls-r-300m-pashto-lm,2022-12-21,apache-2.0,asr,,,,Wer: 0.5159,,License listed | Language evidence | Link responded
 pashto,model,ihanif/whisper-large-pashto,https://huggingface.co/ihanif/whisper-large-pashto,2022-12-14,apache-2.0,asr,,,,Wer: 54.0685,,License listed | Language evidence | Link responded
 pashto,model,ihanif/whisper-medium-pashto-3e-7,https://huggingface.co/ihanif/whisper-medium-pashto-3e-7,2022-12-13,apache-2.0,asr,,,,Wer: 63.1053,,License listed | Language evidence
 pashto,model,ihanif/whisper-small-pashto,https://huggingface.co/ihanif/whisper-small-pashto,2022-12-09,apache-2.0,asr,,,,Wer: 63.1053,,License listed | Language evidence | Link responded
@@ -39,7 +39,7 @@ pashto,model,ihanif/xls-r-1b-pashto,https://huggingface.co/ihanif/xls-r-1b-pasht
 pashto,model,ijazulhaq/bert-base-pashto-v1,https://huggingface.co/ijazulhaq/bert-base-pashto-v1,2023-04-15,mit,nlp,,,,,,License listed | Language evidence | Link responded
 pashto,project,ihanif/wav2vec2-bert-pashto-asr,https://huggingface.co/spaces/ihanif/wav2vec2-bert-pashto-asr,2024-06-01,,asr | nlp | demo,,,,,,Language evidence
 pashto,project,nasirkhansayyad/pashto-whisper-demo,https://huggingface.co/spaces/nasirkhansayyad/pashto-whisper-demo,2026-02-09,apache-2.0,asr | demo,,,,,,License listed | Language evidence | Link responded
-pashto,project,tasal9/ZamAI-Phi3-Mini-Pashto-Demo,https://huggingface.co/spaces/tasal9/ZamAI-Phi3-Mini-Pashto-Demo,2025-08-25,,llm | demo,,,,,,Language evidence
+pashto,project,tasal9/ZamAI-Phi3-Mini-Pashto-Demo,https://huggingface.co/spaces/tasal9/ZamAI-Phi3-Mini-Pashto-Demo,2025-08-25,,llm | demo,,,,,,Language evidence | Link responded
 pashto,project,Umar4321/Pashto-To-English-Urdu,https://huggingface.co/spaces/Umar4321/Pashto-To-English-Urdu,2025-08-28,,mt | demo,,,,,,Language evidence
 pashto,project,Fazlullahmamond/Pashto-Typing,https://github.com/Fazlullahmamond/Pashto-Typing,2021-09-21,mit,demo,,,,,,License listed | Language evidence
 pashto,dataset,oowais/pushto-text-to-speech-dataset,https://huggingface.co/datasets/oowais/pushto-text-to-speech-dataset,2024-06-26,,asr | tts,,160,,,,Language evidence | Link responded
@@ -61,7 +61,7 @@ pashto,dataset,IARPA Babel Pashto Language Pack IARPA-babel104b-v0.4bY,https://h
 pashto,dataset,ihanif/pashto_speech_2k,https://huggingface.co/datasets/ihanif/pashto_speech_2k,,mit,asr,,,,,,License listed | Language evidence
 pashto,dataset,ihanif/pashto_speech_3k,https://huggingface.co/datasets/ihanif/pashto_speech_3k,,mit,asr,,,,,,License listed | Language evidence
 pashto,dataset,koochikoo25/Pashto-Concatenated,https://huggingface.co/datasets/koochikoo25/Pashto-Concatenated,2023-07-19,cc-by-nd-4.0,asr,,4175,,,,License listed | Language evidence | Link responded
-pashto,model,koochikoo25/Whisper-medium-pashto,https://huggingface.co/koochikoo25/Whisper-medium-pashto,2023-07-20,apache-2.0,asr,,,,Wer: 30.731,,License listed | Language evidence | Base model listed
+pashto,model,koochikoo25/Whisper-medium-pashto,https://huggingface.co/koochikoo25/Whisper-medium-pashto,2023-07-20,apache-2.0,asr,,,,Wer: 30.731,,License listed | Language evidence | Link responded | Base model listed
 pashto,project,afaaaak/urdu_pashto_translator,https://huggingface.co/spaces/afaaaak/urdu_pashto_translator,2025-10-04,mit,mt | translation | demo,,,,,,License listed | Language evidence
 pashto,project,DrSaqlainHassan/PashtoTokenixer,https://huggingface.co/spaces/DrSaqlainHassan/PashtoTokenixer,2026-01-06,apache-2.0,nlp | pos-tagging | demo,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,arsalagrey/pashto,https://huggingface.co/datasets/arsalagrey/pashto,2024-05-03,,,,,,,,Language evidence | Link responded
@@ -70,11 +70,11 @@ pashto,dataset,arsalagrey/pashto-books-json,https://huggingface.co/datasets/arsa
 pashto,model,Jawaria/wav2vec2-large-xls-r-300m-pashto-colab-final-1,https://huggingface.co/Jawaria/wav2vec2-large-xls-r-300m-pashto-colab-final-1,2023-06-01,,,,,,,,Language evidence
 pashto,dataset,"OPED (Open Pashto-English Dictionary): Preliminary version, 30 October 2025",https://zenodo.org/records/17487678,2025-10-30,cc-by-4.0,,,,,,,License listed | Language evidence
 pashto,project,adnankarim/ihanif-whisper-base-pashto,https://huggingface.co/spaces/adnankarim/ihanif-whisper-base-pashto,2023-07-07,,,,,,,,Language evidence
-pashto,project,adnankarim/ihanif-whisper-medium-pashto-3e-7,https://huggingface.co/spaces/adnankarim/ihanif-whisper-medium-pashto-3e-7,2023-07-12,,,,,,,,Language evidence
+pashto,project,adnankarim/ihanif-whisper-medium-pashto-3e-7,https://huggingface.co/spaces/adnankarim/ihanif-whisper-medium-pashto-3e-7,2023-07-12,,,,,,,,Language evidence | Link responded
 pashto,project,amirajorloo/jira-auto-direction-chrome-extension,https://github.com/amirajorloo/jira-auto-direction-chrome-extension,2020-11-30,,,,,,,,Language evidence | Link responded
 pashto,dataset,Clitic Particles and the Typology of 2P Languages,https://zenodo.org/records/15010591,2009-03-10,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
 pashto,project,Early Pregnancy Loss [Pashto],https://zenodo.org/doi/10.5281/zenodo.18325729,2026-01-21,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
-pashto,project,Fazlullahmamond/hadith-collection-pashto,https://github.com/Fazlullahmamond/hadith-collection-pashto,2022-03-16,,,,,,,,Language evidence
+pashto,project,Fazlullahmamond/hadith-collection-pashto,https://github.com/Fazlullahmamond/hadith-collection-pashto,2022-03-16,,,,,,,,Language evidence | Link responded
 pashto,project,Female Birth Control Part I [Pashto],https://zenodo.org/doi/10.5281/zenodo.18325040,2026-01-21,,,,,,,,Language evidence
 pashto,project,Female Birth Control Part II [Pashto],https://zenodo.org/doi/10.5281/zenodo.18325401,2026-01-21,,,,,,,,Language evidence
 pashto,project,haseebjanhamraz/PashtoFonts,https://github.com/haseebjanhamraz/PashtoFonts,2023-02-05,,,,,,,,Language evidence | Link responded
@@ -97,10 +97,10 @@ pashto,code,sinaahmadi/PersoArabicLID,https://github.com/sinaahmadi/PersoArabicL
 pashto,project,tasal9/pashto-base-bloom-space,https://huggingface.co/spaces/tasal9/pashto-base-bloom-space,,,,,,,,,Language evidence
 pashto,project,tasal9/ZamAI-mt5-Pashto-Demo,https://huggingface.co/spaces/tasal9/ZamAI-mt5-Pashto-Demo,,,,,,,,,Language evidence
 pashto,dataset,Towards a Typology of Endoclitics,https://zenodo.org/records/15041544,2016-10-12,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
-pashto,project,Haseeb-007/Pashto-sekho,https://huggingface.co/spaces/Haseeb-007/Pashto-sekho,2026-02-19,mit,,,,,,,License listed | Language evidence
-pashto,model,ijazulhaq/bert-base-pashto-c,https://huggingface.co/ijazulhaq/bert-base-pashto-c,2023-07-29,mit,nlp,,,,,,License listed | Language evidence
+pashto,project,Haseeb-007/Pashto-sekho,https://huggingface.co/spaces/Haseeb-007/Pashto-sekho,2026-02-19,mit,,,,,,,License listed | Language evidence | Link responded
+pashto,model,ijazulhaq/bert-base-pashto-c,https://huggingface.co/ijazulhaq/bert-base-pashto-c,2023-07-29,mit,nlp,,,,,,License listed | Language evidence | Link responded
 pashto,project,Introduction to Postpartum Care for Refugee women [Pashto],https://zenodo.org/doi/10.5281/zenodo.18324878,2026-01-21,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
-pashto,project,lecramyajiv/fonts-arabic-extra,https://github.com/lecramyajiv/fonts-arabic-extra,2023-12-18,,,,,,,,Language evidence
+pashto,project,lecramyajiv/fonts-arabic-extra,https://github.com/lecramyajiv/fonts-arabic-extra,2023-12-18,,,,,,,,Language evidence | Link responded
 pashto,project,ShahZamanPatan/Pashto-Baran,https://github.com/ShahZamanPatan/Pashto-Baran,2024-08-15,ofl-1.1,,,,,,,License listed | Language evidence | Link responded
 pashto,project,"Comparative Linguistic Analysis of German and Pashto: Exploring Structural, Phonological, and Historical Similarities Between Two Indo-European Languages",https://zenodo.org/doi/10.5281/zenodo.18752070,2026-02-24,,,,,,,,Language evidence | Similar title
 pashto,project,Similarities Between Pashtun and German Populations: A genetic Perspective,https://zenodo.org/doi/10.5281/zenodo.18751992,2026-02-24,,,,,,,,Language evidence | Link responded | Similar title
@@ -128,7 +128,7 @@ pashto,dataset,tasal9/ZamAi-Pashto-Datasets-V2,https://huggingface.co/datasets/t
 pashto,dataset,tasal9/zamai-pashto-voice2voice,https://huggingface.co/datasets/tasal9/zamai-pashto-voice2voice,2026-05-08,cc-by-4.0,asr,,,,,,License listed | Language evidence
 pashto,project,khuramullah/pakhtonresturent,https://huggingface.co/spaces/khuramullah/pakhtonresturent,2026-07-23,,,,,,,,Language evidence
 pashto,dataset,nassimjp/pashto-wikipedia-sft,https://huggingface.co/datasets/nassimjp/pashto-wikipedia-sft,2026-06-30,cc-by-sa-4.0,llm,,,,,,License listed | Language evidence
-pashto,dataset,tasal9/ZamAI-Pashto-High-Qualituly-Dataset,https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset,2025-07-02,mit,llm | mt,,,,,,License listed | Language evidence
+pashto,dataset,tasal9/ZamAI-Pashto-High-Qualituly-Dataset,https://huggingface.co/datasets/tasal9/ZamAI-Pashto-High-Qualituly-Dataset,2025-07-02,mit,llm | mt,,,,,,License listed | Language evidence | Link responded
 pashto,model,BuzzASR/pashto,https://huggingface.co/BuzzASR/pashto,2026-09-08,mit,asr,,,,,,License listed | Language evidence | Link responded | Base model listed
 pashto,model,tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF,https://huggingface.co/tinyopsec/MiniCPM5-2B-SFT-Pashto-GGUF,2026-09-14,apache-2.0,llm,,,,,,License listed | Language evidence | Link responded | Base model listed | Possible derivative
 pashto,model,nassimjp/MiniCPM5-1B-Pashto,https://huggingface.co/nassimjp/MiniCPM5-1B-Pashto,2026-09-09,apache-2.0,llm,,,,,,License listed | Language evidence | Link responded | Base model listed
@@ -169,8 +169,8 @@ pashto,dataset,tasal9/ZamAI-Pashto-Mega-Dataset,https://huggingface.co/datasets/
 pashto,model,Cptn-maazff37/whisper-small-Pashto__,https://huggingface.co/Cptn-maazff37/whisper-small-Pashto__,2024-07-15,apache-2.0,asr,,,,Word Error Rate (WER): 59.1205,,License listed | Language evidence | Base model listed
 pashto,model,mibarhim/whisper-small-pashto,https://huggingface.co/mibarhim/whisper-small-pashto,2026-10-28,apache-2.0,asr,,,,"During training, on 500 dev clips: loss 0.3107, raw WER 29.10.",,License listed | Language evidence | Base model listed
 pashto,model,nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF,https://huggingface.co/nassimjp/MiniCPM-V-4.7-1B-Pashto-Base-GGUF,2026-10-15,apache-2.0,llm,,,,,,License listed | Language evidence | Base model listed | Possible derivative
-pashto,dataset,Ahmadsajid2026/pashto-engineering-dictionary,https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary,2026-11-23,mit,dictionary,,,,,,License listed | Language evidence
-pashto,dataset,junaid008/pak_pashto_roman,https://huggingface.co/datasets/junaid008/pak_pashto_roman,2026-12-09,cc-by-4.0,mt,,,,,,License listed | Language evidence
+pashto,dataset,Ahmadsajid2026/pashto-engineering-dictionary,https://huggingface.co/datasets/Ahmadsajid2026/pashto-engineering-dictionary,2026-11-23,mit,dictionary,,,,,,License listed | Language evidence | Link responded
+pashto,dataset,junaid008/pak_pashto_roman,https://huggingface.co/datasets/junaid008/pak_pashto_roman,2026-12-09,cc-by-4.0,mt,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,nassimjp/pashto-english-translation-showcase,https://huggingface.co/datasets/nassimjp/pashto-english-translation-showcase,2026-05-23,cc-by-4.0,translation,,119073,,,,License listed | Language evidence | Link responded
 pashto,dataset,nassimjp/Pashto-Legal-Context-2K-Raw-Data,https://huggingface.co/datasets/nassimjp/Pashto-Legal-Context-2K-Raw-Data,2026-11-26,cc-by-4.0,llm,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,nassimjp/pashto-nepali-sft-4ways,https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways,2026-12-12,cc-by-4.0,llm | mt,,,,,,License listed | Language evidence
@@ -181,13 +181,14 @@ pashto,model,muumair11/Qehwa-Pashto-LLM-Q4_K_M-GGUF,https://huggingface.co/muuma
 pashto,dataset,nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset,https://huggingface.co/datasets/nassimjp/Friendly-Pashto-AI-Assistant-Reasoning-Dataset,2026-10-06,apache-2.0,llm,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,nassimjp/garzanda-abi-pashto-reasoning,https://huggingface.co/datasets/nassimjp/garzanda-abi-pashto-reasoning,2026-12-27,apache-2.0,llm,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,nassimjp/pashto-ai-gemma4-pollution-benchmark,https://huggingface.co/datasets/nassimjp/pashto-ai-gemma4-pollution-benchmark,2026-10-10,apache-2.0,benchmarking,,,,,,License listed | Language evidence
-pashto,dataset,nassimjp/pashto-reasoning-plus,https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus,2026-10-09,apache-2.0,llm,,,,,,License listed | Language evidence
+pashto,dataset,nassimjp/pashto-reasoning-plus,https://huggingface.co/datasets/nassimjp/pashto-reasoning-plus,2026-10-09,apache-2.0,llm,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,ihanif/pashto-corpus,https://huggingface.co/datasets/ihanif/pashto-corpus,2026-02-27,cc-by-4.0,nlp,,,,,,License listed | Language evidence | Link responded
-pashto,dataset,Pashto Common Voice Speech Corpus Metadata,https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata,,cc0-1.0,nlp | speech,,,,,,License listed | Language evidence
+pashto,dataset,Pashto Common Voice Speech Corpus Metadata,https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-common-voice-speech-corpus-metadata,,cc0-1.0,nlp | speech,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,"Pashto-English Translation Pairs (37,820)",https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-english-translation-pairs-37820,,cc-by-sa-4.0,translation,,,,,,License listed | Language evidence
 pashto,dataset,Pashto Speech FLEURS: Metadata + Sample Audio,https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-speech-fleurs-metadata-sample-audio,,cc-by-4.0,speech,,,,,,License listed | Language evidence | Link responded
 pashto,dataset,Pashto Wikipedia Corpus and Statistics,https://www.kaggle.com/datasets/abdulbasitdarwesh/pashto-wikipedia-corpus-and-statistics,,cc-by-sa-4.0,nlp,,,,,,License listed | Language evidence
 pashto,dataset,nassimjp/Confusing-Pashto-Reasoning,https://huggingface.co/datasets/nassimjp/Confusing-Pashto-Reasoning,2026-09-29,apache-2.0,llm,,,,,,License listed | Language evidence
+pashto,dataset,Kandahari Pashto Lexical and Pronunciation Corpus — Afghanistan,https://zenodo.org/doi/10.5281/zenodo.25703650,2026-12-28,cc-by-4.0,nlp,,,,,,License listed | Language evidence
 pashto,paper,PsOCR: Benchmarking Large Multimodal Models for Optical Character Recognition in Low-resource Pashto Language,https://www.semanticscholar.org/paper/d2743c0dcdbc65f5b46fcec2f0ba7cb379c4134f,2025,,ocr | research,,,,,,Language evidence | Similar title
 pashto,paper,"Benchmarking Whisper for Low-Resource Speech Recognition: An N-Shot Evaluation on Pashto, Punjabi, and Urdu",https://www.semanticscholar.org/paper/13104eddc785756132a19242ac7e74442b145693,2025,,asr | mt,,,,,,Language evidence
 pashto,paper,Deep Learning-Based Detection of One and Two-Column Textual Blocks in Camera-Captured Pashto Documents Images,https://www.semanticscholar.org/paper/8c9d2628e23d5c27edc656071f11f0e78124d182,2025,,ocr,,,,,,Language evidence
@@ -219,7 +220,7 @@ pashto,paper,A New Etymological Vocabulary of Pashto,https://openalex.org/W20714
 pashto,paper,A reference grammar of Pashto,http://wals.info/refdb/record/7189,,,,,,,,,Language evidence
 pashto,paper,CER-HV: A CER-Based Human-in-the-Loop Framework for Cleaning Datasets Applied to Arabic-Script HTR,https://arxiv.org/abs/2601.16713,,,,,,,,,Language evidence | Link responded
 pashto,paper,"Critical study of the travelogues of Dr Altaf Yousafzai (In The Context of ""Thailand kay Rang"", ""Nile kay Sang"" and  ""Bakhal-e-Hinduwush Bakhsham"")",https://zenodo.org/records/13937101,2024-10-15,,,,,,,,Language evidence
-pashto,paper,Depiction of Women's Cries in Pashto Landai Poetry,https://zenodo.org/records/15524281,2025-05-26,,,,,,,,Language evidence
+pashto,paper,Depiction of Women's Cries in Pashto Landai Poetry,https://zenodo.org/records/15524281,2025-05-26,,,,,,,,Language evidence | Link responded
 pashto,paper,Divorce And Women’s Rights: Should Women have Equal Rights? (Pashto),https://opendata.uni-halle.de//handle/1981185920/123991,,,,,,,,,Language evidence
 pashto,paper,Doing Pashto,https://doi.org/10.1080/02690055.2015.1068987,2015-10-02,,,,,,,,Language evidence
 pashto,paper,Editorial Note (Dari),https://opendata.uni-halle.de//handle/1981185920/123994,,,,,,,,,Language evidence
@@ -286,7 +287,7 @@ pashto,paper,Syntax and morphology of Baniswola Pashto: investigating universal 
 pashto,paper,The development and evaluation of an automatic clitic generator for Pashto language,https://www.semanticscholar.org/paper/3d95449d67799fcac83f855984cb0c29cc500d7b,2025,,,,,,,,Language evidence
 pashto,paper,The Role of Early Literary Biographies (Tazkiri) in the Ancient History of Pashto Literature,https://www.semanticscholar.org/paper/4938170077d3430c2e3f9fadc161ed7b79242917,2025,,,,,,,,Language evidence
 pashto,paper,The Roshani Movement literary services and the contribution of this Movement in the development of Pashto Literature,https://www.semanticscholar.org/paper/88a3cd1ec497844c5997ae1795f8e72bbb314112,2025,,,,,,,,Language evidence
-pashto,paper,Topicalization in Pashto,https://doi.org/10.31703/gssr.2020(v-i).17,2020-03-30,,,,,,,,Language evidence
+pashto,paper,Topicalization in Pashto,https://doi.org/10.31703/gssr.2020(v-i).17,2020-03-30,,,,,,,,Language evidence | Link responded
 pashto,paper,A Comparison of Pashto and Turkmen Languages Vowel,https://www.semanticscholar.org/paper/9acff7425bcd0d6fe8ebca8945dd0f450cbd1ebb,2025,,,,,,,,Language evidence
 pashto,paper,ANIMALS AS METAPHORS: AN ANALYSIS OF GENDER REPRESENTATION IN PASHTO PROVERBS,https://www.semanticscholar.org/paper/8cc1765aa09f175f567d8fd607953638391f89da,2025,,,,,,,,Language evidence
 pashto,paper,"Cross-Linguistic Influence: Pashto Speakers Learning English Phonology, Grammar, and Vocabulary",https://www.semanticscholar.org/paper/b36e77a2c2609641b3c601a811b6abaa62a323ce,2025,,,,,,,,Language evidence
@@ -443,11 +444,11 @@ punjabi,paper,Language change in young Panjabi/English children: implications fo
 punjabi,paper,A Corpus Based Quantitative Analysis of Gurmukhi Script,https://doi.org/10.1201/9781003224068-12,2022-02-15,,,Gurmukhi,,,,,Language evidence
 punjabi,paper,Offline Handwritten Gurmukhi Character Recognition: A Review,https://doi.org/10.14257/ijseia.2016.10.5.08,2016-05-31,,OCR,Gurmukhi,,,,,Language evidence
 punjabi,paper,Frontline Publishers of Punjabi Language Books,https://doi.org/10.14429/djlit.40.04.15811,2020-07-29,,,,,,,,Language evidence | Link responded
-punjabi,paper,Recurrent Neural Network based Language Modeling for Punjabi ASR,https://doi.org/10.14445/23488387/ijcse-v7i9p102,2020-09-25,,Speech recognition | Language modeling,,,,,,Language evidence
-punjabi,paper,Recognition of Typewritten Gurmukhi Characters,https://doi.org/10.1504/ijcaet.2022.10043542,2022,,,Gurmukhi,,,,,Language evidence | Similar title
+punjabi,paper,Recurrent Neural Network based Language Modeling for Punjabi ASR,https://doi.org/10.14445/23488387/ijcse-v7i9p102,2020-09-25,,Speech recognition | Language modeling,,,,,,Language evidence | Link responded
+punjabi,paper,Recognition of Typewritten Gurmukhi Characters,https://doi.org/10.1504/ijcaet.2022.10043542,2022,,,Gurmukhi,,,,,Language evidence | Link responded | Similar title
 punjabi,paper,Recognition of typewritten Gurmukhi characters,https://doi.org/10.1504/ijcaet.2022.125710,2022,,,Gurmukhi,,,,,Language evidence | Link responded | Similar title
 punjabi,paper,Advancing Deep Learning Techniques for Low-Resource Shahmukhi Punjabi Language Processing,https://doi.org/10.1504/ijcast.2026.10075028,2026,,,Shahmukhi,,,,,Language evidence | Link responded | Similar title
-punjabi,paper,Advancing deep learning techniques for low-resource Shahmukhi Punjabi language processing,https://doi.org/10.1504/ijcast.2026.155955,2026,,,Shahmukhi,,,,,Language evidence | Similar title
+punjabi,paper,Advancing deep learning techniques for low-resource Shahmukhi Punjabi language processing,https://doi.org/10.1504/ijcast.2026.155955,2026,,,Shahmukhi,,,,,Language evidence | Link responded | Similar title
 punjabi,paper,Language and Identity: The Panjabi Language in Delhi,https://doi.org/10.1515/ijsl.1978.16.93,1978,,,,,,,,Language evidence
 punjabi,paper,Language maintenance or language shift among the Punjabi Sikh community in Malaysia?,https://doi.org/10.1515/ijsl.2003.026,2003-01-23,,,,,,,,Language evidence | Link responded
 punjabi,paper,Panjabi/English language alternation in the early school years,https://doi.org/10.1515/mult.1992.11.4.355,1992,,,,,,,,Language evidence | Link responded
@@ -481,12 +482,12 @@ punjabi,paper,Panjabi Grammar in Outline,https://doi.org/10.4324/9781315760803-1
 punjabi,paper,Appendix 1 Using a Panjabi (Gurmukhi) Dictionary,https://doi.org/10.4324/9781315760803-31,2016-08-25,,Lexicography,Gurmukhi,,,,,Language evidence
 punjabi,paper,Estudio basado en corpus sobre el perfil de vocabulario del lenguaje Shahmukhi Punjabi.,https://doi.org/10.46377/dilemas.v27i1.1582,2019-08-01,,,Shahmukhi,,,,,Language evidence
 punjabi,paper,Identification and Separation of Complex Sentences from Punjabi Language,https://doi.org/10.5120/11902-7976,2013-05-17,,,,,,,,Language evidence | Link responded
-punjabi,paper,Continuous Speech Recognition for Punjabi Language,https://doi.org/10.5120/12563-9002,2013-06-26,,Speech recognition,,,,,,Language evidence
+punjabi,paper,Continuous Speech Recognition for Punjabi Language,https://doi.org/10.5120/12563-9002,2013-06-26,,Speech recognition,,,,,,Language evidence | Link responded
 punjabi,paper,Handwritten Gurmukhi Numeral Recognition using Different Feature Sets,https://doi.org/10.5120/3361-4640,2011-08-31,,OCR,Gurmukhi,,,,,Language evidence
 punjabi,paper,Isolated Handwritten Words Segmentation Techniques in Gurmukhi Script,https://doi.org/10.5120/547-713,2010-02-25,,OCR,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,paper,Sentiment Analysis of Political Reviews in Punjabi Language,https://doi.org/10.5120/ijca2015906297,2015-09-17,,Sentiment analysis,,,,,,Language evidence
 punjabi,paper,Word Sense Disambiguation: Enhanced Lesk Approach in Punjabi Language,https://doi.org/10.5120/ijca2015906938,2015-11-17,,,,,,,,Language evidence
-punjabi,paper,GFUC: Gurmukhi Font and Unicode Converter,https://doi.org/10.5120/ijca2015906946,2015-11-17,,Writing systems,Gurmukhi,,,,,Language evidence
+punjabi,paper,GFUC: Gurmukhi Font and Unicode Converter,https://doi.org/10.5120/ijca2015906946,2015-11-17,,Writing systems,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,paper,Topic Tracking for Punjabi Language,https://doi.org/10.5121/cseij.2011.1304,2011-08-30,,,,,,,,Language evidence
 punjabi,paper,Building a Text-to-Speech System for Punjabi Language,https://doi.org/10.5121/csit.2017.70806,2017-06-24,,Speech synthesis,,,,,,Language evidence
 punjabi,paper,Pronominal Anaphora Resolution in Punjabi Language,https://doi.org/10.5121/ijfcst.2014.4408,2014-07-31,,,,,,,,Language evidence
@@ -501,15 +502,16 @@ punjabi,paper,Grammaticalization of Morphological Changes Manifested in Finite S
 punjabi,paper,Digital Language Vitality: A Case Study of Punjabi (Shahmukhi) in the Cyber Era,https://doi.org/10.71281/jals.v3i3.464,2025-09-17,,,Shahmukhi,,,,,Language evidence
 punjabi,paper,"Language Shift: A Case of Punjabi Language in Sahiwal District, Pakistan.",https://doi.org/10.7176/jlll/71-06,2020-10,,,,,,,,Language evidence
 punjabi,software,gurmukhi-character-recognition,https://github.com/12DishaParmar/gurmukhi-character-recognition,2026-09-01,,OCR,Gurmukhi,,,,,Language evidence | Link responded
-punjabi,software,punjabi-news-classification,https://github.com/aayush-10k/punjabi-news-classification,2026-12-23,,Text classification,,,,,,Language evidence | Similar title
+punjabi,software,punjabi-news-classification,https://github.com/aayush-10k/punjabi-news-classification,2026-12-23,,Text classification,,,,,,Language evidence | Link responded | Similar title
 punjabi,software,punjabi-gurmukhi-morphology-analyzer,https://github.com/abhistorm/punjabi-gurmukhi-morphology-analyzer,2026-12-31,mit,Linguistics,Gurmukhi,,,,,License listed | Language evidence
 punjabi,software,Neural-network-on-the-Gurmukhi-dataset,https://github.com/adityamishra5050/Neural-network-on-the-Gurmukhi-dataset,2023-11-17,,,Gurmukhi,,,,,Language evidence
-punjabi,software,Gurmukhi-OCR,https://github.com/amandeep-punjabi/Gurmukhi-OCR,2026-03-08,,OCR,Gurmukhi,,,,,Language evidence | Similar title
+punjabi,software,Gurmukhi-OCR,https://github.com/amandeep-punjabi/Gurmukhi-OCR,2026-03-08,,OCR,Gurmukhi,,,,,Language evidence | Link responded | Similar title
 punjabi,software,gurmukhi-script-anki,https://github.com/amandeep-r/gurmukhi-script-anki,2026-12-01,mit,,Gurmukhi,,,,,License listed | Language evidence | Link responded
 punjabi,software,punjabi_news_classification,https://github.com/arnav-goel121/punjabi_news_classification,2026-12-27,,Text classification,,,,,,Language evidence | Link responded | Similar title
-punjabi,software,Digit-Gurmukhi-Recognition-System,https://github.com/arshdeepk1209-web/Digit-Gurmukhi-Recognition-System,2026-04-28,,,Gurmukhi,,,,,Language evidence
+punjabi,software,Digit-Gurmukhi-Recognition-System,https://github.com/arshdeepk1209-web/Digit-Gurmukhi-Recognition-System,2026-04-28,,,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,software,Gurmukhi-Handwritten-Digit-Classification,https://github.com/AYUSH-777/Gurmukhi-Handwritten-Digit-Classification,2023-04-30,,OCR | Text classification,Gurmukhi,,,,,Language evidence | Similar title
 punjabi,software,Gurmukhi-Manuscript-OCR,https://github.com/chaitanyasingla018-cloud/Gurmukhi-Manuscript-OCR,2026-10-20,,OCR,Gurmukhi,,,,,Language evidence
+punjabi,software,punjabi_news_classification,https://github.com/gitanshbirdi716-alt/punjabi_news_classification,2027-01-02,,Text classification,,,,,,Language evidence | Similar title
 punjabi,software,punjabi-ocr,https://github.com/gurmukhi-repo/punjabi-ocr,2026-09-16,,OCR,,,,,,Language evidence
 punjabi,software,gurmukhi-phonetic-keyboard-layout,https://github.com/gurs1kh/gurmukhi-phonetic-keyboard-layout,2019-09-11,,Writing systems,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,software,Gurmukhi-Manuscript-Dataset,https://github.com/harpalpup/Gurmukhi-Manuscript-Dataset,2026-06-16,,,Gurmukhi,,,,,Language evidence | Link responded
@@ -522,7 +524,7 @@ punjabi,software,gurmukhi-word-games,https://github.com/jujhars13/gurmukhi-word-
 punjabi,software,Gurmukhi_OCR,https://github.com/kamv123/Gurmukhi_OCR,2025-08-09,,OCR,Gurmukhi,,,,,Language evidence | Similar title
 punjabi,software,gurmukhi-mlp-ocr,https://github.com/kartikjhawar750-png/gurmukhi-mlp-ocr,2026-09-25,,OCR,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,software,Punjabi_Headline_Classification,https://github.com/Khagendra-12/Punjabi_Headline_Classification,2026-12-31,,Text classification,,,,,,Language evidence | Link responded
-punjabi,software,panjabi-phonetic-keyboard-XKB,https://github.com/kirtisinghks/panjabi-phonetic-keyboard-XKB,2026-03-12,,Writing systems,,,,,,Language evidence
+punjabi,software,panjabi-phonetic-keyboard-XKB,https://github.com/kirtisinghks/panjabi-phonetic-keyboard-XKB,2026-03-12,,Writing systems,,,,,,Language evidence | Link responded
 punjabi,software,Gurmukhi-Handwritten-Digit-Classification,https://github.com/kkravuri/Gurmukhi-Handwritten-Digit-Classification,2023-04-28,,OCR | Text classification,Gurmukhi,,,,,Language evidence | Similar title
 punjabi,software,gurmukhi-transliteration,https://github.com/lamba/gurmukhi-transliteration,2026-03-15,,Transliteration,Gurmukhi,,,,,Language evidence
 punjabi,software,gurmukhi-digit-classification,https://github.com/m22ai667-iitj/gurmukhi-digit-classification,2023-04-29,,Text classification,Gurmukhi,,,,,Language evidence | Link responded
@@ -541,7 +543,7 @@ punjabi,software,Gurmukhi-Handwritten-Digit-Classification-Building-neural-netwo
 punjabi,software,Shahmukhi_keyboard,https://github.com/SilverFennec/Shahmukhi_keyboard,2026-12-12,,Writing systems,Shahmukhi,,,,,Language evidence
 punjabi,software,Punjabi-English-Crosslingual-Retrieval,https://github.com/SmilyJasrotia111/Punjabi-English-Crosslingual-Retrieval,2026-12-27,,,,,,,,Language evidence | Link responded
 punjabi,software,punjabi-shahmukhi-nlp-rag,https://github.com/suhail-datascience-ai/punjabi-shahmukhi-nlp-rag,2026-09-18,mit,,Shahmukhi,,,,,License listed | Language evidence | Link responded
-punjabi,software,gurmukhi-model-training-data,https://github.com/surindersingh1699/gurmukhi-model-training-data,2026-03-15,,,Gurmukhi,,,,,Language evidence
+punjabi,software,gurmukhi-model-training-data,https://github.com/surindersingh1699/gurmukhi-model-training-data,2026-03-15,,,Gurmukhi,,,,,Language evidence | Link responded
 punjabi,software,Gurmukhi-Text-Reader,https://github.com/taran11313/Gurmukhi-Text-Reader,2025-07-17,,,Gurmukhi,,,,,Language evidence
 punjabi,software,gurmukhi-input,https://github.com/thehimmat/gurmukhi-input,2026-06-24,mit,,Gurmukhi,,,,,License listed | Language evidence | Link responded
 punjabi,software,gurmukhi-voice-search,https://github.com/thehimmat/gurmukhi-voice-search,2024-12-19,,,Gurmukhi,,,,,Language evidence | Link responded
@@ -552,7 +554,7 @@ punjabi,software,Shahmukhi-POS-Tagging,https://github.com/toqeerehsan/Shahmukhi-
 punjabi,software,punjabi-pdf-translator,https://github.com/Tushar-R-09/punjabi-pdf-translator,2026-12-11,,Translation,,,,,,Language evidence
 punjabi,software,PunjabiWeb-Shahmukhi,https://github.com/usmanxgit/PunjabiWeb-Shahmukhi,2026-11-02,,,Shahmukhi,,,,,Language evidence
 punjabi,software,urdu-punjabi-shahmukhi-nlp,https://github.com/warda-tariqq/urdu-punjabi-shahmukhi-nlp,2026-03-28,mit,,Shahmukhi,,,,,License listed | Language evidence | Link responded
-punjabi,software,Gurmukhi_OCR_App,https://github.com/WatheqAlmurisi/Gurmukhi_OCR_App,2026-10-24,mit,OCR,Gurmukhi,,,,,License listed | Language evidence
+punjabi,software,Gurmukhi_OCR_App,https://github.com/WatheqAlmurisi/Gurmukhi_OCR_App,2026-10-24,mit,OCR,Gurmukhi,,,,,License listed | Language evidence | Link responded
 punjabi,software,gurmukhi-cnn-ocr,https://github.com/yrsnagri07/gurmukhi-cnn-ocr,2026-09-25,mit,OCR,Gurmukhi,,,,,License listed | Language evidence
 punjabi,model,whisper-large-v3-gurmukhi-lora,https://huggingface.co/abhi8799/whisper-large-v3-gurmukhi-lora,2026-06-22,,Speech recognition,Gurmukhi,,,,,Language evidence | Possible derivative
 punjabi,model,whisper-large-v3-turbo-gurmukhi-lora,https://huggingface.co/abhi8799/whisper-large-v3-turbo-gurmukhi-lora,2026-06-17,mit,Speech recognition,Gurmukhi,,,,,License listed | Language evidence | Similar title | Base model listed | Possible derivative
@@ -560,7 +562,7 @@ punjabi,model,whisper-small-gurmukhi-lora,https://huggingface.co/abhi8799/whispe
 punjabi,model,punjabi-news-sentiment-xlm-roberta-v1,https://huggingface.co/adyarahul/punjabi-news-sentiment-xlm-roberta-v1,2025-06-03,,Sentiment analysis | Text classification | Language modeling,,,,,,Language evidence | Link responded
 punjabi,model,whisper-punjabi-ct2,https://huggingface.co/AI-pro11/whisper-punjabi-ct2,2026-09-26,,Speech recognition,,,,,,Language evidence
 punjabi,model,wav2vec2-large-xls-r-300m-panjabi-colab,https://huggingface.co/AlphaNinja27/wav2vec2-large-xls-r-300m-panjabi-colab,2022-07-27,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Link responded
-punjabi,model,gemma-2-2b-it-punjabi-finetuned,https://huggingface.co/amanpreetsingh459/gemma-2-2b-it-punjabi-finetuned,2024-11-23,gemma,Text generation,,,,,,License listed | Language evidence | Base model listed
+punjabi,model,gemma-2-2b-it-punjabi-finetuned,https://huggingface.co/amanpreetsingh459/gemma-2-2b-it-punjabi-finetuned,2024-11-23,gemma,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
 punjabi,model,gemma-2-2b-punjabi-finetuned,https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned,2024-11-10,gemma,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
 punjabi,model,gemma-2-2b-punjabi-finetuned-2,https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned-2,2024-12-07,,Text generation,,,,,,Language evidence
 punjabi,model,gemma-2-2b-punjabi-finetuned-3,https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned-3,2024-12-18,,Text generation,,,,,,Language evidence | Base model listed
@@ -587,8 +589,8 @@ punjabi,dataset,Punjabi_pan_igt_dataset,https://huggingface.co/datasets/hf-repo-
 punjabi,dataset,Punjabi_pnb_igt_dataset,https://huggingface.co/datasets/hf-repo-anonymized/Punjabi_pnb_igt_dataset,2026-12-24,,,,100,,,,Language evidence | Link responded | Similar title
 punjabi,dataset,IndicTTS_Punjabi_verified,https://huggingface.co/datasets/IhorShevchuk/IndicTTS_Punjabi_verified,2026-10-24,,,,,,,,Language evidence
 punjabi,dataset,Roleplay-Panjabi,https://huggingface.co/datasets/jojo-ai-mst/Roleplay-Panjabi,2024-10-04,mit,,,,,,,License listed | Language evidence
-punjabi,dataset,panjabi-ocr,https://huggingface.co/datasets/jssaluja/panjabi-ocr,2025-10-05,,OCR,,25000,,,,Language evidence
-punjabi,dataset,panjabi_eval,https://huggingface.co/datasets/kdcyberdude/panjabi_eval,2024-03-16,mit,,,,,,,License listed | Language evidence
+punjabi,dataset,panjabi-ocr,https://huggingface.co/datasets/jssaluja/panjabi-ocr,2025-10-05,,OCR,,25000,,,,Language evidence | Link responded
+punjabi,dataset,panjabi_eval,https://huggingface.co/datasets/kdcyberdude/panjabi_eval,2024-03-16,mit,,,,,,,License listed | Language evidence | Link responded
 punjabi,dataset,Punjabi_ASR_datasets,https://huggingface.co/datasets/kdcyberdude/Punjabi_ASR_datasets,2024-05-15,,Speech recognition,,129631,,,,Language evidence | Link responded
 punjabi,dataset,punjabi-tts-dataset,https://huggingface.co/datasets/KisharXCoder/punjabi-tts-dataset,2026-03-11,,Speech synthesis,,2700,,,,Language evidence
 punjabi,dataset,Punjabi_pan_igt_dataset,https://huggingface.co/datasets/lowresource-igt/Punjabi_pan_igt_dataset,2026-05-20,,,,94,,,,Language evidence | Similar title
@@ -602,7 +604,7 @@ punjabi,dataset,Punjabi-STEM-Frontier-CoT-Corpus,https://huggingface.co/datasets
 punjabi,dataset,Punjabi-Studio-Voice-Corpus,https://huggingface.co/datasets/Nam-toon-studio/Punjabi-Studio-Voice-Corpus,2026-08-18,apache-2.0,,,,,,,License listed | Language evidence
 punjabi,dataset,punjabi-wikipedia-hard-qa,https://huggingface.co/datasets/Nam-toon-studio/punjabi-wikipedia-hard-qa,2026-12-30,cc-by-sa-4.0,,,,,,,License listed | Language evidence | Link responded
 punjabi,dataset,Sehaj-Gurmukhi-Frontier-Reasoning,https://huggingface.co/datasets/Nam-toon-studio/Sehaj-Gurmukhi-Frontier-Reasoning,2026-08-18,apache-2.0,,Gurmukhi,,,,,License listed | Language evidence | Link responded
-punjabi,dataset,punjabi-asr,https://huggingface.co/datasets/nicsaurabhsharma/punjabi-asr,2025-12-15,,Speech recognition,,39238,,,,Language evidence
+punjabi,dataset,punjabi-asr,https://huggingface.co/datasets/nicsaurabhsharma/punjabi-asr,2025-12-15,,Speech recognition,,39238,,,,Language evidence | Link responded
 punjabi,dataset,whisper-punjabi-dataset,https://huggingface.co/datasets/PharynxAI/whisper-punjabi-dataset,2025-12-15,,Speech recognition,,,,,,Language evidence | Link responded
 punjabi,dataset,Panjabi-Classification,https://huggingface.co/datasets/PolyglotFyp-Mindless/Panjabi-Classification,2024-07-30,,Text classification,,400986,,,,Language evidence
 punjabi,dataset,Punjabi-Sentiment-Classifcation,https://huggingface.co/datasets/polyglots/Punjabi-Sentiment-Classifcation,2025-08-06,,Sentiment analysis,,2000,,,,Language evidence | Link responded
@@ -614,10 +616,10 @@ punjabi,dataset,english_punjabi_translation_cohere_fmt,https://huggingface.co/da
 punjabi,dataset,alpaca-punjabi-cleaned,https://huggingface.co/datasets/saillab/alpaca-punjabi-cleaned,2024-09-20,,,,,,,,Language evidence | Link responded
 punjabi,dataset,alpaca_punjabi_taco,https://huggingface.co/datasets/saillab/alpaca_punjabi_taco,2024-06-04,,,,,,,,Language evidence
 punjabi,dataset,audio_tts_description_punjabi,https://huggingface.co/datasets/SayantanJoker/audio_tts_description_punjabi,2025-03-15,,Speech synthesis,,6868,,,,Language evidence
-punjabi,dataset,punjabi-speech-dataset,https://huggingface.co/datasets/shunyalabs/punjabi-speech-dataset,2025-08-25,,,,32650,,,,Language evidence
+punjabi,dataset,punjabi-speech-dataset,https://huggingface.co/datasets/shunyalabs/punjabi-speech-dataset,2025-08-25,,,,32650,,,,Language evidence | Link responded
 punjabi,dataset,Punjabi_Transliteration_Corpus,https://huggingface.co/datasets/SLPG/Punjabi_Transliteration_Corpus,2024-07-14,,Transliteration,,,,,,Language evidence
-punjabi,dataset,punjabi-conversational-speech,https://huggingface.co/datasets/SpeechDataAI/punjabi-conversational-speech,2026-10-10,,,,,,,,Language evidence
-punjabi,dataset,IndicTTS_Punjabi,https://huggingface.co/datasets/SPRINGLab/IndicTTS_Punjabi,2025-01-27,cc-by-4.0,,,6892,,,,License listed | Language evidence | Similar title
+punjabi,dataset,punjabi-conversational-speech,https://huggingface.co/datasets/SpeechDataAI/punjabi-conversational-speech,2026-10-10,,,,,,,,Language evidence | Link responded
+punjabi,dataset,IndicTTS_Punjabi,https://huggingface.co/datasets/SPRINGLab/IndicTTS_Punjabi,2025-01-27,cc-by-4.0,,,6892,,,,License listed | Language evidence | Link responded | Similar title
 punjabi,dataset,flan_combined_task1005_pib_translation_malayalam_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1005_pib_translation_malayalam_punjabi,2025-02-28,,Translation,,4473,,,,Language evidence | Link responded
 punjabi,dataset,flan_combined_task1007_pib_translation_english_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1007_pib_translation_english_punjabi,2025-03-05,,Translation,,4474,,,,Language evidence | Link responded
 punjabi,dataset,flan_combined_task1012_pib_translation_punjabi_hindi,https://huggingface.co/datasets/supergoose/flan_combined_task1012_pib_translation_punjabi_hindi,2025-03-10,,Translation,,4473,,,,Language evidence | Link responded
@@ -626,7 +628,7 @@ punjabi,dataset,flan_combined_task1025_pib_translation_bengali_punjabi,https://h
 punjabi,dataset,flan_combined_task1029_pib_translation_marathi_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1029_pib_translation_marathi_punjabi,2025-03-10,,Translation,,4478,,,,Language evidence
 punjabi,dataset,flan_combined_task1039_pib_translation_oriya_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1039_pib_translation_oriya_punjabi,2025-03-03,,Translation,,2646,,,,Language evidence | Link responded
 punjabi,dataset,flan_combined_task1044_pib_translation_punjabi_gujarati,https://huggingface.co/datasets/supergoose/flan_combined_task1044_pib_translation_punjabi_gujarati,2025-03-10,,Translation,,4471,,,,Language evidence | Link responded
-punjabi,dataset,flan_combined_task1051_pib_translation_punjabi_urdu,https://huggingface.co/datasets/supergoose/flan_combined_task1051_pib_translation_punjabi_urdu,2025-03-03,,Translation,,4470,,,,Language evidence
+punjabi,dataset,flan_combined_task1051_pib_translation_punjabi_urdu,https://huggingface.co/datasets/supergoose/flan_combined_task1051_pib_translation_punjabi_urdu,2025-03-03,,Translation,,4470,,,,Language evidence | Link responded
 punjabi,dataset,flan_combined_task1052_pib_translation_urdu_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1052_pib_translation_urdu_punjabi,2025-03-10,,Translation,,4467,,,,Language evidence | Link responded
 punjabi,dataset,flan_combined_task1066_pib_translation_telugu_punjabi,https://huggingface.co/datasets/supergoose/flan_combined_task1066_pib_translation_telugu_punjabi,2025-03-03,,Translation,,3240,,,,Language evidence | Link responded
 punjabi,model,punjabi-hate-speech-muril,https://huggingface.co/DevxAman/punjabi-hate-speech-muril,2026-03-06,mit,Text classification,,,,,,License listed | Language evidence
@@ -645,7 +647,7 @@ punjabi,model,w2v-bert-punjabi,https://huggingface.co/kdcyberdude/w2v-bert-punja
 punjabi,model,whisper-large-v3-turbo-Punjabi-Version1,https://huggingface.co/khushi1234455687/whisper-large-v3-turbo-Punjabi-Version1,2024-12-27,mit,Speech recognition,,,,Wer: 56.5078,,License listed | Language evidence | Link responded | Base model listed
 punjabi,model,whisper-large-v3-turbo-Punjabi-Version2,https://huggingface.co/khushi1234455687/whisper-large-v3-turbo-Punjabi-Version2,2024-12-28,,Speech recognition,,,,,,Language evidence
 punjabi,model,punjabi-question-answering-squad-bert,https://huggingface.co/l3cube-pune/punjabi-question-answering-squad-bert,2025-05-10,cc-by-4.0,Language modeling,,,,,,License listed | Language evidence
-punjabi,model,Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter,https://huggingface.co/mahnoornaeem47/Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter,2026-08-19,llama3.1,Text generation,Shahmukhi,,,,,License listed | Language evidence | Base model listed
+punjabi,model,Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter,https://huggingface.co/mahnoornaeem47/Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter,2026-08-19,llama3.1,Text generation,Shahmukhi,,,,,License listed | Language evidence | Link responded | Base model listed
 punjabi,model,whisper-large-v3-punjabi,https://huggingface.co/meg51/whisper-large-v3-punjabi,2024-09-03,,Speech recognition,,,,,,Language evidence | Similar title
 punjabi,model,punjabi-bert-ner,https://huggingface.co/mirfan899/punjabi-bert-ner,2023-09-13,apache-2.0,Text classification | Language modeling | Named entity recognition,,,,F1: 0.7748,,License listed | Language evidence | Base model listed
 punjabi,model,punjabi-distilbert-ner,https://huggingface.co/mirfan899/punjabi-distilbert-ner,2023-09-12,apache-2.0,Text classification | Named entity recognition,,,,F1: 0.7534,,License listed | Language evidence | Base model listed
@@ -693,36 +695,36 @@ sindhi,paper,Translations and commentaries of the Qurʾān in Sindhi Language,ht
 sindhi,paper,Note on Sindhi Language and Transliteration,https://doi.org/10.1515/9781785330827-004,2022-12-31,,Transliteration,,,,,,Language evidence | Similar title
 sindhi,paper,Multilingualism and language decay: the case of Indian Sindhi,https://doi.org/10.1515/ijsl.1989.75.55,1989,,,,,,,,Language evidence
 sindhi,paper,Morphology-Assisted Sindhi Text Analysis for Natural Language Processing Applications,https://doi.org/10.17485/ijst/v16i35.1719,2023-09-26,,Linguistics,,,,,,Language evidence
-sindhi,paper,To Build Corpus of Sindhi Language,https://doi.org/10.17993/3ctecno.2019.specialissue2.100-115,2019-05-17,,,,,,,,Language evidence
+sindhi,paper,To Build Corpus of Sindhi Language,https://doi.org/10.17993/3ctecno.2019.specialissue2.100-115,2019-05-17,,,,,,,,Language evidence | Link responded
 sindhi,paper,Developing language technology tools and resources for a resource-poor language: Sindhi,https://doi.org/10.18653/v1/n16-2008,2016,,,,,,,,Language evidence
 sindhi,paper,"Content Analysis of Language Textbooks (English, Urdu, Sindhi) for Inclusivity",https://doi.org/10.20547/jess0611806104,2018-03,,,,,,,,Language evidence
 sindhi,paper,Ontology based Semantic Analysis framework in Sindhi Language,https://doi.org/10.21015/vtse.v13i1.2080,2025-03-31,,,,,,,,Language evidence | Link responded
 sindhi,paper,The Sindhi Language: A Journey Through Time,https://doi.org/10.2139/ssrn.5100613,2025,,,,,,,,Language evidence
 sindhi,paper,Internal migration and changes in language repertoire among Sindhi youth,https://doi.org/10.22363/2687-0088-34258,2023-12-15,,,,,,,,Language evidence
-sindhi,paper,Translations and Commentaries of the Qur'an in Sindhi Language,https://doi.org/10.2307/1580264,1963-12-31,,Translation,,,,,,Language evidence
+sindhi,paper,Translations and Commentaries of the Qur'an in Sindhi Language,https://doi.org/10.2307/1580264,1963-12-31,,Translation,,,,,,Language evidence | Link responded
 sindhi,paper,Language and Politics in a Pakistan Province: The Sindhi Language Movement,https://doi.org/10.2307/2645724,1995-11-01,,,,,,,,Language evidence
 sindhi,paper,Note on Sindhi Language and Transliteration,https://doi.org/10.2307/j.ctvswx7d4.6,2016-10-01,,Transliteration,,,,,,Language evidence | Link responded | Similar title
 sindhi,paper,CAPTCHA Design: A Novel Security Method using Sindhi Language,https://doi.org/10.30534/ijatcse/2021/901032021,2021-06-15,,,,,,,,Language evidence
 sindhi,paper,Multimedia Based e-Learning for Educating Children in Sindhi Language,https://doi.org/10.30537/sjcms.v4i1.518,2020,,,,,,,,Language evidence
 sindhi,paper,Sindhi Language,https://doi.org/10.32388/65h6kj,2020-02-02,,,,,,,,Language evidence | Link responded
 sindhi,paper,Extractive Text Summarization-Based Framework for Sindhi Language,https://doi.org/10.33411/ijist/1371,2025-05-19,,,,,,,,Language evidence | Link responded
-sindhi,paper,Exploring the phonological and grammatical distinctiveness of the Sindhi language,https://doi.org/10.33545/27068919.2025.v7.i2a.1382,2025-02-01,,Linguistics,,,,,,Language evidence
+sindhi,paper,Exploring the phonological and grammatical distinctiveness of the Sindhi language,https://doi.org/10.33545/27068919.2025.v7.i2a.1382,2025-02-01,,Linguistics,,,,,,Language evidence | Link responded
 sindhi,paper,A Brief Review of Research on the Sindhi Language,https://doi.org/10.47205/makhz.2021%282-iv%2944,2021-12-31,,,,,,,,Language evidence
-sindhi,paper,Perceptions of Sindhi Intelligentsia towards English Language learning,https://doi.org/10.51872/prjah.vol4.iss2.224,2022-11-05,,,,,,,,Language evidence
+sindhi,paper,Perceptions of Sindhi Intelligentsia towards English Language learning,https://doi.org/10.51872/prjah.vol4.iss2.224,2022-11-05,,,,,,,,Language evidence | Link responded
 sindhi,paper,"Language Policy and Its Consequences on Sindhi Language Teaching in Sindh, Pakistan",https://doi.org/10.5539/ijel.v8n5p135,2018-05-23,,,,,,,,Language evidence
 sindhi,paper,TPTS: Text pre-processing Techniques for Sindhi Language,https://doi.org/10.58619/pjest.v4i3.89,2023-06-28,,,,,,,,Language evidence | Link responded
 sindhi,paper,Speech to Text by Using the Sindhi Language,https://doi.org/10.58921/ijaims.v1i1.21,2022-09-09,,Speech recognition,,,,,,Language evidence
-sindhi,paper,THE SINDHI TOKEN TAX: ORTHOGRAPHIC PENALTY AND TOKENIZATION INEQUITY BETWEEN ENGLISH AND SINDHI IN LARGE LANGUAGE MODELS,https://doi.org/10.59075/jsrd.v7i8.547,2026-10-01,,Tokenization | Language modeling | Writing systems,,,,,,Language evidence
+sindhi,paper,THE SINDHI TOKEN TAX: ORTHOGRAPHIC PENALTY AND TOKENIZATION INEQUITY BETWEEN ENGLISH AND SINDHI IN LARGE LANGUAGE MODELS,https://doi.org/10.59075/jsrd.v7i8.547,2026-10-01,,Tokenization | Language modeling | Writing systems,,,,,,Language evidence | Link responded
 sindhi,paper,English Language Dominance and Native Language Sustainability: A Quantitative Analysis of Sindhi Speakers’ Perceptions,https://doi.org/10.70670/sra.v3i4.1483,2025-12-25,,,,,,,,Language evidence | Link responded
 sindhi,paper,A Brief Introduction to the Sindhi Language: A Research Overview,https://doi.org/10.71317/rjsa.003.05.0817,2025-09-30,,,,,,,,Language evidence
 sindhi,paper,Exploring Reasons on Lexical Borrowing from English Language (L2) to Sindhi Language (L1),https://doi.org/10.7176/jlll/83-03,2021-11,,,,,,,,Language evidence
 sindhi,paper,Exploring Language Attitudes of Undergraduate English Language Learners Towards Sindhi (L1) and English (L2),https://doi.org/10.7176/jlll/84-02,2021-12,,,,,,,,Language evidence | Link responded
-sindhi,software,sindhi-arabic-script-diacritization-engine,https://github.com/abhistorm/sindhi-arabic-script-diacritization-engine,2026-12-29,mit,,Arabic,,,,,License listed | Language evidence
+sindhi,software,sindhi-arabic-script-diacritization-engine,https://github.com/abhistorm/sindhi-arabic-script-diacritization-engine,2026-12-29,mit,,Arabic,,,,,License listed | Language evidence | Link responded
 sindhi,software,sindhi-nlp,https://github.com/alinawazcode/sindhi-nlp,2026-10-01,mit,,,,,,,License listed | Language evidence | Link responded
 sindhi,software,sindhi-tokenizer,https://github.com/alinawazcode/sindhi-tokenizer,2026-10-20,mit,Tokenization,,,,,,License listed | Language evidence | Link responded | Similar title
 sindhi,software,Sindhi_Sentiment_dataset,https://github.com/alinawazcode/Sindhi_Sentiment_dataset,2026-06-19,,Sentiment analysis,,,,,,Language evidence | Link responded | Similar title
 sindhi,software,apl-aadil_nazar_sindhi_nlp,https://github.com/AmmarBasha2011/apl-aadil_nazar_sindhi_nlp,2026-12-24,,,,,,,,Language evidence
-sindhi,software,sindhi-cross-script-rag,https://github.com/anamta-Batool2/sindhi-cross-script-rag,2026-11-25,,,,,,,,Language evidence
+sindhi,software,sindhi-cross-script-rag,https://github.com/anamta-Batool2/sindhi-cross-script-rag,2026-11-25,,,,,,,,Language evidence | Link responded
 sindhi,software,Category-based-Sentiment-Analysis-of-Sindhi-News-Headlines,https://github.com/Anjali-Chebathina/Category-based-Sentiment-Analysis-of-Sindhi-News-Headlines,2026-10-21,,Sentiment analysis,,,,,,Language evidence
 sindhi,software,sindhi-JEV,https://github.com/ArsalanKaleem/sindhi-JEV,2026-11-22,apache-2.0,,,,,,,License listed | Language evidence | Link responded
 sindhi,software,sindhi-llm,https://github.com/damonchandio/sindhi-llm,2026-11-10,,Language modeling,,,,,,Language evidence
@@ -736,11 +738,11 @@ sindhi,software,SiHSOLD-3K-Sindhi-Hate-Speech,https://github.com/kashifaliturk/S
 sindhi,software,sindhi-keyboard,https://github.com/khubiadahmed-hue/sindhi-keyboard,2026-12-24,,Writing systems,,,,,,Language evidence | Link responded
 sindhi,software,sindhi-voice-listening,https://github.com/Mahrah1210/sindhi-voice-listening,2026-12-29,,,,,,,,Language evidence
 sindhi,software,Sindhi-News-Sentiment-Analysis,https://github.com/Nithyasri-k/Sindhi-News-Sentiment-Analysis,2026-11-18,,Sentiment analysis,,,,,,Language evidence | Link responded
-sindhi,software,sindhi-asr,https://github.com/Sahillatif0/sindhi-asr,2026-12-17,,Speech recognition,,,,,,Language evidence
+sindhi,software,sindhi-asr,https://github.com/Sahillatif0/sindhi-asr,2026-12-17,,Speech recognition,,,,,,Language evidence | Link responded
 sindhi,software,sindhi-tts,https://github.com/Sahillatif0/sindhi-tts,2026-12-25,,Speech synthesis,,,,,,Language evidence | Link responded | Similar title
 sindhi,software,sindhi-poetic-keyboard-,https://github.com/shahbazdeedar555-tech/sindhi-poetic-keyboard-,2026-09-19,,Writing systems,,,,,,Language evidence | Link responded
 sindhi,software,sindhi-language-authority,https://github.com/sindhi-language-authority/sindhi-language-authority,2026-12-31,,,,,,,,Language evidence
-sindhi,software,zayn-sindhi-pro,https://github.com/Zayndev77/zayn-sindhi-pro,2026-12-19,ofl-1.1,,,,,,,License listed | Language evidence
+sindhi,software,zayn-sindhi-pro,https://github.com/Zayndev77/zayn-sindhi-pro,2026-12-19,ofl-1.1,,,,,,,License listed | Language evidence | Link responded
 sindhi,model,whisper-medium-sindhi-lora,https://huggingface.co/aahanlulla18/whisper-medium-sindhi-lora,2026-08-29,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Link responded | Base model listed | Possible derivative
 sindhi,model,omni-asr-llm-7b-sindhi-cv25FT,https://huggingface.co/Ahmad990/omni-asr-llm-7b-sindhi-cv25FT,2026-06-23,,Speech recognition | Language modeling,,,,,,Language evidence
 sindhi,model,mt5-sindhi-qa-sdquad,https://huggingface.co/alinawazmahar/mt5-sindhi-qa-sdquad,2026-06-07,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
@@ -749,8 +751,8 @@ sindhi,model,sindhi-sentiment-xlmr,https://huggingface.co/alinawazmahar/sindhi-s
 sindhi,model,sindhi-tokenizer,https://huggingface.co/alinawazmahar/sindhi-tokenizer,2026-10-20,cc-by-sa-4.0,Tokenization,,,,,,License listed | Language evidence | Similar title
 sindhi,model,sindhi,https://huggingface.co/BuzzASR/sindhi,2026-09-08,mit,Speech recognition,,,,,,License listed | Language evidence | Base model listed
 sindhi,model,qwen2.5-sindhi-chat,https://huggingface.co/DanishMahdi/qwen2.5-sindhi-chat,2026-09-21,,Text generation,,,,BLEU: 3.715,,Language evidence | Link responded | Base model listed
-sindhi,model,Sindhi_News_cat,https://huggingface.co/DanishMahdi/Sindhi_News_cat,2025-07-04,mit,Text classification,,,,Accuracy: 0.9911,,License listed | Language evidence | Base model listed
-sindhi,dataset,sindhi-corpus-505m,https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-505m,2026-03-04,apache-2.0,,,742379,,,,License listed | Language evidence
+sindhi,model,Sindhi_News_cat,https://huggingface.co/DanishMahdi/Sindhi_News_cat,2025-07-04,mit,Text classification,,,,Accuracy: 0.9911,,License listed | Language evidence | Link responded | Base model listed
+sindhi,dataset,sindhi-corpus-505m,https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-505m,2026-03-04,apache-2.0,,,742379,,,,License listed | Language evidence | Link responded
 sindhi,dataset,sindhi-corpus-clean,https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-clean,2026-06-18,,,,528723,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-corpus-langid-clean,https://huggingface.co/datasets/aakashMeghwar01/sindhi-corpus-langid-clean,2026-06-19,,,,491776,,,,Language evidence
 sindhi,dataset,Sindhi-Intelligence-Core-SFT,https://huggingface.co/datasets/aakashMeghwar01/Sindhi-Intelligence-Core-SFT,2026-03-05,apache-2.0,,,,,,,License listed | Language evidence | Link responded
@@ -762,12 +764,12 @@ sindhi,dataset,Telugu-LLM-Labs___sindhi_alpaca_yahma_cleaned_filtered,https://hu
 sindhi,dataset,Sindhi_Legal_1,https://huggingface.co/datasets/DanishMahdi/Sindhi_Legal_1,2025-06-12,apache-2.0,,,,,,,License listed | Language evidence
 sindhi,dataset,Sindhi-Open-Lexicon,https://huggingface.co/datasets/Deshsindhu12/Sindhi-Open-Lexicon,2026-08-20,cc-by-4.0,Lexicography,,,,,,License listed | Language evidence | Link responded | Similar title
 sindhi,dataset,pocket-tts-sindhi-data,https://huggingface.co/datasets/Diksha-xvg/pocket-tts-sindhi-data,2026-12-29,cc-by-4.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
-sindhi,dataset,plaintext-wikipedia-full-sindhi,https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sindhi,2026-10-15,cc-by-sa-4.0,,,,,,,License listed | Language evidence
+sindhi,dataset,plaintext-wikipedia-full-sindhi,https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-sindhi,2026-10-15,cc-by-sa-4.0,,,,,,,License listed | Language evidence | Link responded
 sindhi,dataset,Sindhi-OCR-Benchmark,https://huggingface.co/datasets/hellosindh/Sindhi-OCR-Benchmark,2026-11-29,,OCR,,,,,,Language evidence
 sindhi,dataset,sindhi-pretraining-corpus,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus,2026-03-21,,,,826684,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-pretraining-corpus-part1,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part1,2026-03-24,,,,3964847,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-pretraining-corpus-part1-cleaned,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part1-cleaned,2026-03-29,,,,3964844,,,,Language evidence | Link responded
-sindhi,dataset,sindhi-pretraining-corpus-part2,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part2,2026-03-23,,,,52729,,,,Language evidence
+sindhi,dataset,sindhi-pretraining-corpus-part2,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part2,2026-03-23,,,,52729,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-pretraining-corpus-part3,https://huggingface.co/datasets/jamalimubashirali/sindhi-pretraining-corpus-part3,2026-03-23,,,,9237,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-sft-corpus-part1,https://huggingface.co/datasets/jamalimubashirali/sindhi-sft-corpus-part1,2026-09-13,,,,52252,,,,Language evidence | Link responded
 sindhi,dataset,Sindhi-Abstractive-Summarization-100,https://huggingface.co/datasets/Kashif786/Sindhi-Abstractive-Summarization-100,2026-11-27,cc-by-sa-4.0,,,,,,,License listed | Language evidence
@@ -780,7 +782,7 @@ sindhi,dataset,Sindhi-Instruct-And-Purity-Bench-200,https://huggingface.co/datas
 sindhi,dataset,Sindhi-MultiChunk-Edge-RAG-45,https://huggingface.co/datasets/Kashif786/Sindhi-MultiChunk-Edge-RAG-45,2026-11-26,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
 sindhi,dataset,sindhi-multilingual-gold-corpus-raw,https://huggingface.co/datasets/Kashif786/sindhi-multilingual-gold-corpus-raw,2026-10-07,mit,,,,,,,License listed | Language evidence
 sindhi,dataset,Sindhi-MultiTask-RAG-QA-80,https://huggingface.co/datasets/Kashif786/Sindhi-MultiTask-RAG-QA-80,2026-11-26,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
-sindhi,dataset,Sindhi-Wikipedia-Clean-CPT-2026,https://huggingface.co/datasets/Kashif786/Sindhi-Wikipedia-Clean-CPT-2026,2026-10-19,mit,,,,,,,License listed | Language evidence
+sindhi,dataset,Sindhi-Wikipedia-Clean-CPT-2026,https://huggingface.co/datasets/Kashif786/Sindhi-Wikipedia-Clean-CPT-2026,2026-10-19,mit,,,,,,,License listed | Language evidence | Link responded
 sindhi,dataset,Sindhi-Wikipedia-RAG-Benchmark-100,https://huggingface.co/datasets/Kashif786/Sindhi-Wikipedia-RAG-Benchmark-100,2026-11-02,cc-by-sa-4.0,,,,,,,License listed | Language evidence | Link responded
 sindhi,dataset,Sindhi-Handwritten-Alphabets,https://huggingface.co/datasets/maddy2104/Sindhi-Handwritten-Alphabets,2025-05-26,cc-by-4.0,OCR,,,,,,License listed | Language evidence
 sindhi,dataset,Sindhi-sentiment-analysis-dataset-100k,https://huggingface.co/datasets/Mahnoornaz/Sindhi-sentiment-analysis-dataset-100k,2026-07-08,mit,Sentiment analysis,,,,,,License listed | Language evidence | Link responded
@@ -798,7 +800,7 @@ sindhi,dataset,Sindhi-NLP-Corpus,https://huggingface.co/datasets/sherrycodes911/
 sindhi,dataset,Sindhi-Open-Lexicon,https://huggingface.co/datasets/SindhiLanguageorg/Sindhi-Open-Lexicon,2026-05-13,cc-by-4.0,Lexicography,,,,,,License listed | Language evidence | Similar title
 sindhi,dataset,sindhi-text-corpus,https://huggingface.co/datasets/wafaali786/sindhi-text-corpus,2026-10-18,,,,,,,,Language evidence | Link responded
 sindhi,dataset,sindhi-gemma4-grand-dataset,https://huggingface.co/datasets/zahidshar19/sindhi-gemma4-grand-dataset,2026-08-21,,,,,,,,Language evidence | Link responded
-sindhi,model,qwen3-sindhi-cpt,https://huggingface.co/hellosindh/qwen3-sindhi-cpt,2026-04-03,apache-2.0,,,,,,,License listed | Language evidence | Base model listed
+sindhi,model,qwen3-sindhi-cpt,https://huggingface.co/hellosindh/qwen3-sindhi-cpt,2026-04-03,apache-2.0,,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,sindhi-bert-ner,https://huggingface.co/hellosindh/sindhi-bert-ner,2026-03-29,mit,Text classification | Language modeling | Named entity recognition,,,,F1**: 77.85%,,License listed | Language evidence | Link responded
 sindhi,model,Sindhi-OCR,https://huggingface.co/hellosindh/Sindhi-OCR,2026-12-06,mit,OCR,,,,"lines, handwriting and full pages), and Sindhi OCR beats them all: its mean accuracy is **79.85%**, against",,License listed | Language evidence | Similar title
 sindhi,model,sindhi-tinyllama-tokenizer,https://huggingface.co/jamalimubashirali/sindhi-tinyllama-tokenizer,2026-03-31,,Tokenization,,,,,,Language evidence | Base model listed
@@ -822,15 +824,15 @@ sindhi,model,gemma-3-270m-sindhi-SFT,https://huggingface.co/Kashif786/gemma-3-27
 sindhi,model,gemma-4-132k-sindhi-optimal-tokenizer,https://huggingface.co/Kashif786/gemma-4-132k-sindhi-optimal-tokenizer,2026-11-03,apache-2.0,Tokenization,,,,,,License listed | Language evidence | Link responded
 sindhi,model,gemma3-1b-sindhi-tokenizer,https://huggingface.co/Kashif786/gemma3-1b-sindhi-tokenizer,2026-03-08,gemma,Tokenization,,,,,,License listed | Language evidence | Base model listed
 sindhi,model,mbert-base-sindhi-cpt,https://huggingface.co/Kashif786/mbert-base-sindhi-cpt,2026-09-04,,,,,,,,Language evidence | Base model listed
-sindhi,model,mBERT-Base-Sindhi-Hate-Speech,https://huggingface.co/Kashif786/mBERT-Base-Sindhi-Hate-Speech,2026-12-05,apache-2.0,Text classification,,,,,,License listed | Language evidence | Base model listed
+sindhi,model,mBERT-Base-Sindhi-Hate-Speech,https://huggingface.co/Kashif786/mBERT-Base-Sindhi-Hate-Speech,2026-12-05,apache-2.0,Text classification,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,mbert-sindhi-tokenizer,https://huggingface.co/Kashif786/mbert-sindhi-tokenizer,2026-02-21,apache-2.0,Tokenization,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,Mdistillbert-Sindhi-Hate-Speech,https://huggingface.co/Kashif786/Mdistillbert-Sindhi-Hate-Speech,2026-12-05,apache-2.0,Text classification,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,ModernBERT-base-sindhi-extended,https://huggingface.co/Kashif786/ModernBERT-base-sindhi-extended,2026-08-09,,,,,,,,Language evidence
 sindhi,model,rembert-sindhi-extended,https://huggingface.co/Kashif786/rembert-sindhi-extended,2026-08-09,,,,,,,,Language evidence | Link responded
 sindhi,model,Sindhi-DistillMBERT-POS-NER-Sentiment,https://huggingface.co/Kashif786/Sindhi-DistillMBERT-POS-NER-Sentiment,2026-09-04,,Sentiment analysis | Named entity recognition,,,,,,Language evidence
-sindhi,model,Sindhi-DistilmBERT-MultiTask,https://huggingface.co/Kashif786/Sindhi-DistilmBERT-MultiTask,2026-09-02,apache-2.0,Text classification,,,,,,License listed | Language evidence | Base model listed
+sindhi,model,Sindhi-DistilmBERT-MultiTask,https://huggingface.co/Kashif786/Sindhi-DistilmBERT-MultiTask,2026-09-02,apache-2.0,Text classification,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,sindhi-gemma-4-E2B-it-128k-sft,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-128k-sft,2026-10-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
-sindhi,model,sindhi-gemma-4-E2B-it-128k-sft-GGUF,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-128k-sft-GGUF,2026-11-01,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed | Possible derivative
+sindhi,model,sindhi-gemma-4-E2B-it-128k-sft-GGUF,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-128k-sft-GGUF,2026-11-01,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed | Possible derivative
 sindhi,model,sindhi-gemma-4-E2B-it-132k-cpt,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-cpt,2026-11-22,gemma,Text generation,,,,> - **Flagship Higher-Accuracy (`5.74B`):** [`Kashif786/sindhi-gemma-4-E4B-it-132k-sft`](https://huggingface.co/Kashif786/sindhi-gemma-4-E4B-it-132k-sft),,License listed | Language evidence | Base model listed
 sindhi,model,sindhi-gemma-4-E2B-it-132k-sft,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-sft,2026-11-22,gemma,Text generation,,,,,,License listed | Language evidence | Base model listed
 sindhi,model,sindhi-gemma-4-E2B-it-132k-v2-sft,https://huggingface.co/Kashif786/sindhi-gemma-4-E2B-it-132k-v2-sft,2026-11-25,gemma,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
@@ -845,9 +847,9 @@ sindhi,model,Sindhi-mDistilBERT,https://huggingface.co/Kashif786/Sindhi-mDistilB
 sindhi,model,sindhi_wordpiece_20k_3M,https://huggingface.co/Kashif786/sindhi_wordpiece_20k_3M,2026-08-14,apache-2.0,,,,,,,License listed | Language evidence
 sindhi,model,XLM-RoBERTa-Base-Sindhi-Hate-Speech,https://huggingface.co/Kashif786/XLM-RoBERTa-Base-Sindhi-Hate-Speech,2026-12-05,apache-2.0,Text classification | Language modeling,,,,Strong multilingual baseline fine-tuned on SiHSOLD-5K (achieving 96.14% 3-seed Detection Macro-F1 and 88.37% Target Macro-F1).,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,xlm-roberta-large-sindhi-extended,https://huggingface.co/Kashif786/xlm-roberta-large-sindhi-extended,2026-08-09,mit,Language modeling,,,,,,License listed | Language evidence | Link responded | Base model listed
-sindhi,model,xlm-roberta-sindhi-tokenizer,https://huggingface.co/Kashif786/xlm-roberta-sindhi-tokenizer,2026-02-21,mit,Tokenization | Language modeling,,,,,,License listed | Language evidence | Base model listed
+sindhi,model,xlm-roberta-sindhi-tokenizer,https://huggingface.co/Kashif786/xlm-roberta-sindhi-tokenizer,2026-02-21,mit,Tokenization | Language modeling,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,llama3-8b-sindhi-urdu-transliteration-V2-q4km-gguf,https://huggingface.co/mubeen1996/llama3-8b-sindhi-urdu-transliteration-V2-q4km-gguf,2026-04-16,,Transliteration,,,,,,Language evidence | Link responded | Possible derivative
-sindhi,model,Sindhi-Pocket-TTS-Finetuned,https://huggingface.co/Pavithra-246/Sindhi-Pocket-TTS-Finetuned,2026-12-20,cc-by-sa-4.0,Speech synthesis,,,,,,License listed | Language evidence
+sindhi,model,Sindhi-Pocket-TTS-Finetuned,https://huggingface.co/Pavithra-246/Sindhi-Pocket-TTS-Finetuned,2026-12-20,cc-by-sa-4.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 sindhi,model,SampurNER_Sindhi_IndicBERTv2,https://huggingface.co/prachuryyaIITG/SampurNER_Sindhi_IndicBERTv2,2026-01-10,mit,Text classification,,,,F1: 61.13** <br>,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,faster-whisper-medium-sindhi,https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi,2026-12-17,cc-by-4.0,Speech recognition,,,,PyTorch FP16 vs. CTranslate2 INT8 CER:** `5.42%` (`100%` valid Perso-Arabic Sindhi script across all 3 exports).,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,faster-whisper-medium-sindhi-int8,https://huggingface.co/sahillatif0/faster-whisper-medium-sindhi-int8,2026-12-17,cc-by-4.0,Speech recognition,,,,PyTorch FP16 vs. CTranslate2 INT8 CER:** `5.42%` (`100%` valid Perso-Arabic Sindhi script across all 3 exports).,,License listed | Language evidence | Base model listed
@@ -855,15 +857,15 @@ sindhi,model,faster-whisper-small-sindhi-int8,https://huggingface.co/sahillatif0
 sindhi,model,faster-whisper-tiny-sindhi-int8,https://huggingface.co/sahillatif0/faster-whisper-tiny-sindhi-int8,2026-12-31,apache-2.0,Speech recognition,,,,Pure Sindhi (`n=737`):** **`28.93%` WER / `11.38%` CER,,License listed | Language evidence | Base model listed
 sindhi,model,sindhi-tts,https://huggingface.co/sahillatif0/sindhi-tts,2026-12-27,apache-2.0,Speech synthesis,,,,,,License listed | Language evidence | Similar title
 sindhi,model,whisper-medium-sindhi,https://huggingface.co/sahillatif0/whisper-medium-sindhi,2026-12-17,cc-by-4.0,Speech recognition,,,,PyTorch FP16 vs. CTranslate2 INT8 CER:** `5.42%` (`100%` valid Perso-Arabic Sindhi script across all 3 exports).,,License listed | Language evidence | Link responded | Base model listed
-sindhi,model,whisper-small-sindhi,https://huggingface.co/sahillatif0/whisper-small-sindhi,2026-12-31,apache-2.0,Speech recognition,,,,"Eval / best checkpoint:** Step `2000` (`16.41%` WER / `6.23%` CER on `eval=300`, `val_loss=0.205`)",,License listed | Language evidence | Base model listed
+sindhi,model,whisper-small-sindhi,https://huggingface.co/sahillatif0/whisper-small-sindhi,2026-12-31,apache-2.0,Speech recognition,,,,"Eval / best checkpoint:** Step `2000` (`16.41%` WER / `6.23%` CER on `eval=300`, `val_loss=0.205`)",,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,whisper-small-sindhi-ggml,https://huggingface.co/sahillatif0/whisper-small-sindhi-ggml,2026-12-31,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Base model listed
 sindhi,model,whisper-small-sindhi-gguf,https://huggingface.co/sahillatif0/whisper-small-sindhi-gguf,2026-12-31,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Link responded | Base model listed | Possible derivative
 sindhi,model,whisper-tiny-sindhi,https://huggingface.co/sahillatif0/whisper-tiny-sindhi,2026-12-31,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Base model listed
 sindhi,model,monolingual-tokenizer-native-snd-vocab-128000,https://huggingface.co/Sai5480/monolingual-tokenizer-native-snd-vocab-128000,2025-09-23,mit,Tokenization,,,,,,License listed | Language evidence | Link responded
-sindhi,model,Sindhi-Qwen2.5-7B,https://huggingface.co/shaikhsalman/Sindhi-Qwen2.5-7B,2026-04-22,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
+sindhi,model,Sindhi-Qwen2.5-7B,https://huggingface.co/shaikhsalman/Sindhi-Qwen2.5-7B,2026-04-22,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,qwen3-1.7b-sindhi-transliteration,https://huggingface.co/shakeel143/qwen3-1.7b-sindhi-transliteration,2026-11-28,apache-2.0,Transliteration | Text generation,,,,,Approximately 8 GB RAM recommended,License listed | Language evidence | Link responded | Base model listed
 sindhi,model,nemo-sindhi-g2p-conformer,https://huggingface.co/TBOGamer22/nemo-sindhi-g2p-conformer,2026-08-15,mit,,,,,,,License listed | Language evidence
-sindhi,model,mirror-sahillatif0-sindhi-tts,https://huggingface.co/ttsfree/mirror-sahillatif0-sindhi-tts,2026-12-30,apache-2.0,Speech synthesis,,,,,,License listed | Language evidence
+sindhi,model,mirror-sahillatif0-sindhi-tts,https://huggingface.co/ttsfree/mirror-sahillatif0-sindhi-tts,2026-12-30,apache-2.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 sindhi,model,sindhi-styletts2-onnx,https://huggingface.co/ttsfree/sindhi-styletts2-onnx,2026-12-30,apache-2.0,Speech synthesis,,,,,,License listed | Language evidence
 sindhi,model,sarvavox-sindhi-v1,https://huggingface.co/twomuchlabs/sarvavox-sindhi-v1,2026-10-29,,Speech synthesis,,,,,,Language evidence | Link responded
 sindhi,model,shruti-sindhi,https://huggingface.co/udgamlabs/shruti-sindhi,2026-11-06,apache-2.0,Speech recognition,,,,,,License listed | Language evidence | Base model listed
@@ -877,14 +879,14 @@ saraiki,paper,"A Descriptive Grammar of Hindko, Panjabi, and Saraiki",https://do
 saraiki,paper,A Finite-State Morphological Analyzer for Saraiki,https://doi.org/10.21437/sigul.2023-3,2023-08-18,,Linguistics,,,,,,Language evidence | Link responded
 saraiki,paper,Language Attrition and its Impact on Culture – A Case of Saraiki in Dera Ghazi Khan Region,https://doi.org/10.31703/glr.2021%28vi-iii%29.06,2021-09-30,cc-by-nc-4.0,,,,,,,License listed | Language evidence
 saraiki,paper,Exploring the Factors Contributing to the Attrition of Saraiki Language in Dera Ismail Khan,https://doi.org/10.31703/grr.2024%28ix-i%29.17,2024-03-30,cc-by-nc-4.0,,,,,,,License listed | Language evidence
-saraiki,paper,The Effects of Parents' Socialization Using Languages Other Than Their Indigenous Language: A Case Study of the Saraiki Language Shift,https://doi.org/10.31703/gssr.2025%28x-iii%29.04,2025-08-09,cc-by-nc-4.0,,,,,,,License listed | Language evidence
+saraiki,paper,The Effects of Parents' Socialization Using Languages Other Than Their Indigenous Language: A Case Study of the Saraiki Language Shift,https://doi.org/10.31703/gssr.2025%28x-iii%29.04,2025-08-09,cc-by-nc-4.0,,,,,,,License listed | Language evidence | Link responded
 saraiki,paper,Investigating the Impact of Translanguaging on English Proficiency: A Study of Saraiki English Language Learners,https://doi.org/10.31703/gssr.2025%28x-iii%29.16,2025-09-11,cc-by-nc-4.0,,,,,,,License listed | Language evidence | Link responded
 saraiki,paper,Saraiki Language Hybrid Stemmer Using Rule-Based and LSTM-Based Sequence-To-Sequence Model Approach,https://doi.org/10.32350/icr.0202.02,2022-12-25,,,,,,,,Language evidence
 saraiki,paper,Laryngeal Metathesis in Saraiki Language,https://doi.org/10.32350/jcct.51.02,2023-03-31,,,,,,,,Language evidence | Link responded
 saraiki,paper,Impacts of Arabic Language and Literature on Khawaja Farid's Saraiki Poetic Work,https://doi.org/10.36476/jirs.7%3A1.06.2022.10,2022-06-20,,,Arabic,,,,,Language evidence | Link responded
 saraiki,paper,"A Novel Parts of Speech (POS) Tagset for morphological, syntactic and lexical annotations of Saraiki language",https://doi.org/10.36785/2021111459,2021-06-08,,Linguistics,,,,,,Language evidence | Similar title
 saraiki,paper,"A Novel Parts of Speech (POS) Tagset for morphological, syntactic and lexical annotations of Saraiki language",https://doi.org/10.36785/jaes.111459,2021-06-08,,Linguistics,,,,,,Language evidence | Similar title
-saraiki,paper,Interplay between Socio-Economic Factors and Language Shift: A Study of Saraiki Language in D.G. Khan,https://doi.org/10.36902/rjsser-vol1-iss4-2020%28411-417%29,2020-12-26,,,,,,,,Language evidence
+saraiki,paper,Interplay between Socio-Economic Factors and Language Shift: A Study of Saraiki Language in D.G. Khan,https://doi.org/10.36902/rjsser-vol1-iss4-2020%28411-417%29,2020-12-26,,,,,,,,Language evidence | Link responded
 saraiki,paper,Word Stress system of the Saraiki language,https://doi.org/10.4312/ala.11.1.129-145,2021-01-30,,,,,,,,Language evidence
 saraiki,paper,Voice Onset Time (VOT) Analysis of Saraiki Stops: Phonological and Perceptual Implications,https://doi.org/10.47205/plhr.2024%288-iii%2942,2024-09-30,,Linguistics,,,,,,Language evidence | Link responded
 saraiki,paper,Identification of Ideational Grammatical Metaphor in Saraiki Language and its Deployment in Different Registers of Saraiki and English: A Contrastive Study,https://doi.org/10.52015/numljci.v21iii.261,2023-12-31,,,,,,,,Language evidence
@@ -895,7 +897,7 @@ saraiki,paper,URDU21-Historical Study of Hamd-Nigari in Saraiki Language Saraiki
 saraiki,paper,URDU-21 Historical Study of Hamd-Nigari in Saraiki Language Saraiki,https://doi.org/10.53575/u21.v5.03.%2821%29229-235,2021-10-24,,,,,,,,Language evidence
 saraiki,paper,Historical Study of Hamd-Nigari in Saraiki Language Saraiki,https://doi.org/10.53575/u5.v6.01.%2822%2936-42,2022-03-31,,,,,,,,Language evidence
 saraiki,paper,"Saraiki, Punjabi And Urdu: Linguistic And Literary Similarities",https://doi.org/10.58760/dareechaetahqeeq.v4i4.154,2023-12-31,,Linguistics,,,,,,Language evidence
-saraiki,paper,Linguistic choices of Siraiki speakers in the selected life domains,https://doi.org/10.62019/abgmce.v5i1.178,2025-06-30,,Linguistics,,,,,,Language evidence
+saraiki,paper,Linguistic choices of Siraiki speakers in the selected life domains,https://doi.org/10.62019/abgmce.v5i1.178,2025-06-30,,Linguistics,,,,,,Language evidence | Link responded
 saraiki,paper,Folk Wisdom: The Role of figurative language in the Saraiki identity through animal imagery in poetry of Khawaja Ghulam Fareed,https://doi.org/10.62019/hateqj95,2025-12-27,,,,,,,,Language evidence | Link responded
 saraiki,paper,Ethnographic Study of the Saraiki Identity and Its Struggle for Cultural Recognition,https://doi.org/10.62345/jads.2025.14.2.18,2025-05-03,,,,,,,,Language evidence
 saraiki,paper,UNREVEALING LANGUAGE ENDANGERMENT: A SOCIOLINGUISTIC INQUIRY INTO THE DECLINE OF SARAIKI,https://doi.org/10.63878/jalt1448,2025-11-07,,,,,,,,Language evidence
@@ -913,7 +915,7 @@ saraiki,software,Saraiki-Poetry-Sentiment-Analysis-NLP,https://github.com/meeman
 saraiki,software,Saraiki-Modern-Literal-Translation,https://github.com/primebible/Saraiki-Modern-Literal-Translation,2025-11-12,cc0-1.0,Translation,,,,,,License listed | Language evidence
 saraiki,software,Saraiki-ASR-Project,https://github.com/safeetheysay/Saraiki-ASR-Project,2026-12-01,,Speech recognition,,,,,,Language evidence
 saraiki,software,saraiki-speech-assistant,https://github.com/themohal/saraiki-speech-assistant,2026-07-29,,,,,,,,Language evidence
-saraiki,software,saraiki-translation-app,https://github.com/themohal/saraiki-translation-app,2021-03-08,,Translation,,,,,,Language evidence
+saraiki,software,saraiki-translation-app,https://github.com/themohal/saraiki-translation-app,2021-03-08,,Translation,,,,,,Language evidence | Link responded
 saraiki,software,saraiki-whisper-small-app,https://github.com/themohal/saraiki-whisper-small-app,2026-07-28,,Speech recognition,,,,,,Language evidence | Link responded
 saraiki,software,Teaching-AI-to-Speak-Saraiki-A-RoBERTa-Language-Model,https://github.com/themohal/Teaching-AI-to-Speak-Saraiki-A-RoBERTa-Language-Model,2026-07-18,,Language modeling,,,,,,Language evidence
 saraiki,model,saraiki-xlmr-pos-tagger,https://huggingface.co/aphee123/saraiki-xlmr-pos-tagger,2026-11-10,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
@@ -921,7 +923,7 @@ saraiki,dataset,seraiki-handwritten-numerals,https://huggingface.co/datasets/tah
 saraiki,dataset,seraiki-ocr-dataset,https://huggingface.co/datasets/tahaListens/seraiki-ocr-dataset,2025-07-12,,OCR,,,,,,Language evidence | Link responded
 saraiki,model,siraiki,https://huggingface.co/sam422001/siraiki,2025-02-28,apache-2.0,Speech recognition,,,,Wer: 0.5834,,License listed | Language evidence | Base model listed
 saraiki,model,saraiki-english-translation-mt5,https://huggingface.co/themohal/saraiki-english-translation-mt5,2026-09-19,,Translation,,,,,,Language evidence | Link responded
-saraiki,model,saraiki-qwen-8b-tool-use,https://huggingface.co/themohal/saraiki-qwen-8b-tool-use,2026-08-05,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
+saraiki,model,saraiki-qwen-8b-tool-use,https://huggingface.co/themohal/saraiki-qwen-8b-tool-use,2026-08-05,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
 saraiki,model,saraiki-roberta-small-finetuned1,https://huggingface.co/themohal/saraiki-roberta-small-finetuned1,2022-05-07,,Language modeling,,,,,,Language evidence
 saraiki,model,saraiki-text-embeddings,https://huggingface.co/themohal/saraiki-text-embeddings,2026-08-12,mit,,,,,,,License listed | Language evidence
 urdu,paper,A Speech Recognition System for Urdu Language,https://doi.org/10.1007/978-3-540-89853-5_14,2008,,Speech recognition,,,,,,Language evidence
@@ -954,7 +956,7 @@ urdu,paper,A Review on Urdu Language Parsing,https://doi.org/10.14569/ijacsa.201
 urdu,paper,Urdu-ClimateGPT: Adapting LLM for Climate Data in Urdu Language,https://doi.org/10.14569/ijacsa.2026.0170577,2026,,Language modeling,,,,,,Language evidence | Link responded
 urdu,paper,Hindi-Urdu as a pluricentric Language,https://doi.org/10.1515/9783110888140.381,1991-12-31,,,,,,,,Language evidence | Link responded
 urdu,paper,I. The Urdu-Hindi Language Controversy,https://doi.org/10.1515/9783112208687-014,2010-12-31,,,,,,,,Language evidence
-urdu,paper,Evaluating Large Language Models on Urdu Idioms,https://doi.org/10.18653/2026.findings-emnlp.1181,2026,,Language modeling,,,,,,Language evidence
+urdu,paper,Evaluating Large Language Models on Urdu Idioms,https://doi.org/10.18653/2026.findings-emnlp.1181,2026,,Language modeling,,,,,,Language evidence | Link responded
 urdu,paper,Sign Speaks -Urdu Sign Language Recognition System,https://doi.org/10.2139/ssrn.7015518,2026,,,,,,,,Language evidence
 urdu,paper,Urdu Language and Education in India,https://doi.org/10.2307/3518034,2003-05,,,,,,,,Language evidence | Link responded
 urdu,paper,Teaching of Urdu Language: Challenges and Opportunities,https://doi.org/10.25215/1401.324,2026-03-31,,,,,,,,Language evidence | Link responded
@@ -962,7 +964,7 @@ urdu,paper,Urdu Language Translation using LESSA,https://doi.org/10.26438/ijsrcs
 urdu,paper,Urdu Language,https://doi.org/10.32388/gxk2ul,2020-02-02,,,,,,,,Language evidence
 urdu,paper,Translation of English Language into Urdu Language Using LSTM Model,https://doi.org/10.32604/cmc.2023.032290,2023,,Translation,,,,,,Language evidence | Link responded
 urdu,paper,A Review of Urdu Sentiment Analysis with Multilingual Perspective: A Case of Urdu and Roman Urdu Language,https://doi.org/10.3390/computers11010003,2021-12-27,cc-by-4.0,Sentiment analysis,Roman,,,,,License listed | Language evidence
-urdu,paper,Anglicization of Urdu Language: A Lexico Grammatical Analysis of Urdu Advertisements,https://doi.org/10.35484/pssr.2020%284-iii%2946,2020-09-15,,,,,,,,Language evidence
+urdu,paper,Anglicization of Urdu Language: A Lexico Grammatical Analysis of Urdu Advertisements,https://doi.org/10.35484/pssr.2020%284-iii%2946,2020-09-15,,,,,,,,Language evidence | Link responded
 urdu,paper,OBSOLETE WORDS IN URDU LANGUAGE,https://doi.org/10.36755/ijll.v2i1.7,2022-06-24,,,,,,,,Language evidence | Link responded
 urdu,paper,Urdu Language Ideologies and Pakistani Identity,https://doi.org/10.4324/9781003279921-4,2023-08-17,,,,,,,,Language evidence
 urdu,paper,Urdu as an African Language,https://doi.org/10.4324/9781003763734-20,2026-01-05,,,,,,,,Language evidence
@@ -975,6 +977,9 @@ urdu,paper,URDU LANGUAGE VARIATION: A DIACHRONIC STUDY OF URDU DRAMAS,https://do
 urdu,paper,Figure 5: Spacing issues in Urdu language.,https://doi.org/10.7717/peerj-cs.1004/fig-5,,,,,,,,,Language evidence
 urdu,paper,Association Rules Mining for Urdu Language,https://doi.org/10.7763/ijcce.2012.v1.9,2012,,,,,,,,Language evidence
 urdu,software,roman-urdu-formalizer,https://github.com/AbdulHannan-Offixial/roman-urdu-formalizer,2027-01-01,,,Roman,,,,,Language evidence
+urdu,software,Urdu-Keyboard,https://github.com/ahadgg512-hash/Urdu-Keyboard,2027-01-01,,Writing systems,,,,,,Language evidence | Similar title
+urdu,software,roman-urdu-normalizer,https://github.com/ahadi007-del/roman-urdu-normalizer,2027-01-01,,,Roman,,,,,Language evidence | Link responded
+urdu,software,urdu-hate-speech-detection,https://github.com/AhsanAli2030/urdu-hate-speech-detection,2027-01-01,,Text classification,,,,,,Language evidence
 urdu,software,ML-Project-Roman-Urdu-Hate-Speech,https://github.com/akahamzee/ML-Project-Roman-Urdu-Hate-Speech,2026-11-13,,Text classification,Roman,,,,,Language evidence | Link responded
 urdu,software,lehja-pakistani-urdu-tts,https://github.com/akifzeb/lehja-pakistani-urdu-tts,2027-01-01,mit,Speech synthesis,,,,,,License listed | Language evidence | Link responded | Similar title
 urdu,software,Qwen-urdu-bilingual,https://github.com/alikhanloodhe/Qwen-urdu-bilingual,2026-12-23,,,,,,,,Language evidence
@@ -984,8 +989,9 @@ urdu,software,urdu-text-kit,https://github.com/Asadullahqadir-1/urdu-text-kit,20
 urdu,software,shopify-urdu-translation,https://github.com/asimcreative/shopify-urdu-translation,2026-12-16,mit,Translation,,,,,,License listed | Language evidence | Link responded
 urdu,software,urdu-content-skills,https://github.com/asimcreative/urdu-content-skills,2026-12-29,mit,,,,,,,License listed | Language evidence | Link responded
 urdu,software,urdu-chatbot,https://github.com/ayesha07688-dev/urdu-chatbot,2026-12-27,,Text generation,,,,,,Language evidence | Link responded
-urdu,software,roman-urdu-asr-benchmark,https://github.com/AyyanSheikh-tech/roman-urdu-asr-benchmark,2026-12-29,,Speech recognition,Roman,,,,,Language evidence
+urdu,software,roman-urdu-asr-benchmark,https://github.com/AyyanSheikh-tech/roman-urdu-asr-benchmark,2026-12-29,,Speech recognition,Roman,,,,,Language evidence | Link responded
 urdu,software,Riazi-8B-First-Urdu-Reasoning-Large-Language-Model,https://github.com/azheraly/Riazi-8B-First-Urdu-Reasoning-Large-Language-Model,2026-02-15,,Language modeling,,,,,,Language evidence
+urdu,software,NLP-Project-Urdu-Fake-New-Detection,https://github.com/azmatabedi/NLP-Project-Urdu-Fake-New-Detection,2027-01-02,,,,,,,,Language evidence
 urdu,software,urdu-handwriting-ocr,https://github.com/callmeahsanzafar/urdu-handwriting-ocr,2026-12-28,,OCR,,,,,,Language evidence
 urdu,software,urdu-llm-finetune,https://github.com/callmeahsanzafar/urdu-llm-finetune,2026-12-27,,Language modeling,,,,,,Language evidence | Link responded
 urdu,software,urdu-sign-language,https://github.com/callmeahsanzafar/urdu-sign-language,2026-12-27,,,,,,,,Language evidence | Link responded
@@ -996,25 +1002,29 @@ urdu,software,roman-urdu-reliability,https://github.com/Danyal-Shah-tech/roman-u
 urdu,software,urdu-medical-asr,https://github.com/danyala014-ops/urdu-medical-asr,2026-10-11,mit,Speech recognition,,,,,,License listed | Language evidence
 urdu,software,urdu-asr-eval,https://github.com/defnotsalman/urdu-asr-eval,2026-12-30,,Speech recognition,,,,,,Language evidence | Similar title
 urdu,software,Urdu-Voice-AI-keyboard,https://github.com/dextar47/Urdu-Voice-AI-keyboard,2026-12-28,gpl-3.0,Writing systems,,,,,,License listed | Language evidence
-urdu,software,Urdu-keyboard,https://github.com/faizr6884-cmd/Urdu-keyboard,2027-01-01,,Writing systems,,,,,,Language evidence
+urdu,software,Urdu-keyboard,https://github.com/faizr6884-cmd/Urdu-keyboard,2027-01-01,,Writing systems,,,,,,Language evidence | Similar title
 urdu,software,urdu-english-llm,https://github.com/Faseeh06/urdu-english-llm,2026-12-23,,Language modeling,,,,,,Language evidence | Link responded | Similar title
-urdu,software,tokenizer-mini-gpt-english-urdu,https://github.com/FAZII-2/tokenizer-mini-gpt-english-urdu,2026-12-29,,Tokenization | Language modeling,,,,,,Language evidence
+urdu,software,tokenizer-mini-gpt-english-urdu,https://github.com/FAZII-2/tokenizer-mini-gpt-english-urdu,2026-12-29,,Tokenization | Language modeling,,,,,,Language evidence | Link responded
 urdu,software,URDU-OCR-CNN,https://github.com/H0NEYP0T-466/URDU-OCR-CNN,2025-11-28,mit,OCR,,,,,,License listed | Language evidence | Link responded
 urdu,software,roman-urdu-sentiment,https://github.com/Hafiz-Builds-ai/roman-urdu-sentiment,2027-01-01,mit,Sentiment analysis,Roman,,,,,License listed | Language evidence | Similar title
 urdu,software,Roman-Urdu-Sentiment-Classifier,https://github.com/hammadihsan132-cyber/Roman-Urdu-Sentiment-Classifier,2026-12-28,,Sentiment analysis | Text classification,Roman,,,,,Language evidence
+urdu,software,Roman-Urdu-Sentiment-Analyzer,https://github.com/hamna663/Roman-Urdu-Sentiment-Analyzer,2027-01-02,,Sentiment analysis,Roman,,,,,Language evidence | Link responded
 urdu,software,Urdu_Sentiment_Analysis_AI,https://github.com/hamzasikhani094-del/Urdu_Sentiment_Analysis_AI,2026-12-20,,Sentiment analysis,,,,,,Language evidence
 urdu,software,english-urdu-translation,https://github.com/Hasan-Waqar/english-urdu-translation,2026-12-28,,Translation,,,,,,Language evidence
 urdu,software,qalam-urdu-ocr,https://github.com/HassanNizami/qalam-urdu-ocr,2026-11-27,apache-2.0,OCR,,,,,,License listed | Language evidence | Link responded
 urdu,software,harf-urdu-ocr,https://github.com/HuMzAHCodes/harf-urdu-ocr,2026-11-01,,OCR,,,,,,Language evidence
 urdu,software,urdu-potato-qa,https://github.com/iftikharali0440/urdu-potato-qa,2026-12-30,mit,,,,,,,License listed | Language evidence | Link responded
-urdu,software,roman-urdu-tts-preprocessor,https://github.com/Ihsan4822/roman-urdu-tts-preprocessor,2026-12-31,,Speech synthesis,Roman,,,,,Language evidence
+urdu,software,roman-urdu-tts-preprocessor,https://github.com/Ihsan4822/roman-urdu-tts-preprocessor,2026-12-31,,Speech synthesis,Roman,,,,,Language evidence | Link responded
+urdu,software,quran-words-urdu,https://github.com/ik2019-cmd/quran-words-urdu,2027-01-02,,,,,,,,Language evidence
 urdu,software,urdu-font-chrome-extension,https://github.com/imgul/urdu-font-chrome-extension,2026-12-29,,Writing systems,,,,,,Language evidence
 urdu,software,urdu-air-writing,https://github.com/Kamran-Ahmad-tech/urdu-air-writing,2026-12-30,,,,,,,,Language evidence
-urdu,software,urdu-english-qwen-llm,https://github.com/M-Saad-Hussain-Khattak/urdu-english-qwen-llm,2026-12-26,,Language modeling,,,,,,Language evidence
+urdu,software,urdu-english-qwen-llm,https://github.com/M-Saad-Hussain-Khattak/urdu-english-qwen-llm,2026-12-26,,Language modeling,,,,,,Language evidence | Link responded
+urdu,software,urdu-english-ocr,https://github.com/malik-waqas-78/urdu-english-ocr,2027-01-01,apache-2.0,OCR,,,,,,License listed | Language evidence
 urdu,software,Project-Proposal-Title-Urdu-Emotion-Dection-System-From-Text,https://github.com/malikusman266436-wq/Project-Proposal-Title-Urdu-Emotion-Dection-System-From-Text,2026-10-27,,,,,,,,Language evidence
-urdu,software,iqrah-urdu-tts,https://github.com/mohid-mughal/iqrah-urdu-tts,2026-04-18,gpl-3.0,Speech synthesis,,,,,,License listed | Language evidence
+urdu,software,iqrah-urdu-tts,https://github.com/mohid-mughal/iqrah-urdu-tts,2026-04-18,gpl-3.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 urdu,software,roman-urdu-to-devanagari,https://github.com/mubasherkhan1com-afk/roman-urdu-to-devanagari,2027-01-01,mit,,Roman,,,,,License listed | Language evidence | Link responded
 urdu,software,urdu-english-compact-llm,https://github.com/MuhammadTaha305/urdu-english-compact-llm,2026-12-30,apache-2.0,Language modeling,,,,,,License listed | Language evidence | Similar title
+urdu,software,translation-to-english-to-urdu-,https://github.com/MujeebSoo1257/translation-to-english-to-urdu-,2027-01-01,,Translation,,,,,,Language evidence | Link responded
 urdu,software,urdu-ocr-codesaviours-si26-maryam,https://github.com/munawar-maryam/urdu-ocr-codesaviours-si26-maryam,2026-06-29,,OCR,,,,,,Language evidence
 urdu,software,Khowar-Urdu-English-Keyboard,https://github.com/myrmdk/Khowar-Urdu-English-Keyboard,2026-12-30,,Writing systems,,,,,,Language evidence | Link responded
 urdu,software,tafsir-roman-urdu,https://github.com/mzaid007/tafsir-roman-urdu,2026-11-09,mit,,Roman,,,,,License listed | Language evidence | Link responded
@@ -1022,30 +1032,35 @@ urdu,software,roman-urdu-keyboard-models,https://github.com/pauldeggington/roman
 urdu,software,Building-a-Speech-Recognition-System-using-KALDI-and-NLP-for-Urdu-Language,https://github.com/qasimali000/Building-a-Speech-Recognition-System-using-KALDI-and-NLP-for-Urdu-Language,2023-04-10,,Speech recognition,,,,,,Language evidence
 urdu,software,urdu-open-nlp,https://github.com/qmmughal/urdu-open-nlp,2026-12-25,,,,,,,,Language evidence
 urdu,software,roman-urdu-llm-benchmark,https://github.com/r2ja/roman-urdu-llm-benchmark,2026-07-20,mit,Language modeling,Roman,,,,,License listed | Language evidence
+urdu,software,urdu-english-sentiment-analyzer,https://github.com/rafaykhan-art/urdu-english-sentiment-analyzer,2027-01-01,,Sentiment analysis,,,,,,Language evidence | Link responded
 urdu,software,urdu-script-reliability,https://github.com/RanaZaid26194/urdu-script-reliability,2026-12-15,,,,,,,,Language evidence | Link responded
 urdu,software,bolo-urdu,https://github.com/RazaOlakh/bolo-urdu,2026-12-30,mit,,,,,,,License listed | Language evidence
 urdu,software,Urdu-BPE-Tokenizer,https://github.com/reeham4411/Urdu-BPE-Tokenizer,2026-10-11,,Tokenization,,,,,,Language evidence | Similar title
 urdu,software,Roman-urdu-sentiment,https://github.com/sadiamunir123/Roman-urdu-sentiment,2026-12-27,,Sentiment analysis,Roman,,,,,Language evidence | Similar title
-urdu,software,Urdu-Document-OCR-UTRNet,https://github.com/samanashfaq05/Urdu-Document-OCR-UTRNet,2026-12-28,,OCR,,,,,,Language evidence
+urdu,software,Urdu-Document-OCR-UTRNet,https://github.com/samanashfaq05/Urdu-Document-OCR-UTRNet,2026-12-28,,OCR,,,,,,Language evidence | Link responded
 urdu,software,urdu-english-voice-study,https://github.com/Sameer-Khan100/urdu-english-voice-study,2026-12-29,,,,,,,,Language evidence | Link responded
 urdu,software,urdu-voice-order-assistant,https://github.com/shahabk10/urdu-voice-order-assistant,2026-12-30,mit,,,,,,,License listed | Language evidence
+urdu,software,musannaf-ibn-abi-shaybah-urdu,https://github.com/shahbazalikhanusa-a11y/musannaf-ibn-abi-shaybah-urdu,2027-01-01,,,,,,,,Language evidence | Link responded
 urdu,software,URDU-AI-GENERATED-TEXT-DETECTION,https://github.com/shahzadhaneef65-lab/URDU-AI-GENERATED-TEXT-DETECTION,2026-12-29,,,,,,,,Language evidence
 urdu,software,Urdu-AI-Text-Detection,https://github.com/shahzadhaneef65-lab/Urdu-AI-Text-Detection,2026-12-29,,,,,,,,Language evidence | Link responded
 urdu,software,abusive---language---english---roman---urdu,https://github.com/Sidra-Malik44/abusive---language---english---roman---urdu,2026-12-29,,,Roman,,,,,Language evidence
 urdu,software,urdu-quiz-lora,https://github.com/swatiXO/urdu-quiz-lora,2026-12-29,,,,,,,,Language evidence | Link responded | Possible derivative
+urdu,software,Khudi-A-Roman-Urdu-Persona-Language-Model-via-QLoRA-Fine-Tuning-of-Llama-3.1-8B-Instruct,https://github.com/syedmahmood656/Khudi-A-Roman-Urdu-Persona-Language-Model-via-QLoRA-Fine-Tuning-of-Llama-3.1-8B-Instruct,2026-09-15,mit,Language modeling,Roman,,,,,License listed | Language evidence
+urdu,software,Nizam-e-AI-Roman-Urdu-Poetry-Engine-,https://github.com/syedmahmood656/Nizam-e-AI-Roman-Urdu-Poetry-Engine-,2026-01-22,mit,,Roman,,,,,License listed | Language evidence | Link responded
 urdu,software,Quran-Translation-into-English-Urdu,https://github.com/tahirbaba/Quran-Translation-into-English-Urdu,2026-12-27,,Translation,,,,,,Language evidence
-urdu,software,COCO-Urdu,https://github.com/umair-hassan2/COCO-Urdu,2025-09-09,,,,,,,,Language evidence | Similar title
+urdu,software,COCO-Urdu,https://github.com/umair-hassan2/COCO-Urdu,2025-09-09,,,,,,,,Language evidence | Link responded | Similar title
 urdu,software,English-Urdu-Chatbot,https://github.com/wizz-ctrl/English-Urdu-Chatbot,2026-12-27,,Text generation,,,,,,Language evidence
 urdu,software,Urdu_ASR,https://github.com/wrafique007/Urdu_ASR,2026-12-07,,Speech recognition,,,,,,Language evidence | Link responded
-urdu,software,STAR-URDU-KEYBOARD,https://github.com/yallaludopk0001-ship-it/STAR-URDU-KEYBOARD,2026-12-21,,Writing systems,,,,,,Language evidence
-urdu,software,urdu-english-fiqh-corpus,https://github.com/yasinULLAH/urdu-english-fiqh-corpus,2026-12-25,,,,,,,,Language evidence
+urdu,software,STAR-URDU-KEYBOARD,https://github.com/yallaludopk0001-ship-it/STAR-URDU-KEYBOARD,2026-12-21,,Writing systems,,,,,,Language evidence | Link responded
+urdu,software,urdu-english-fiqh-corpus,https://github.com/yasinULLAH/urdu-english-fiqh-corpus,2026-12-25,,,,,,,,Language evidence | Link responded
+urdu,software,urdu-tts,https://github.com/zainmustafai/urdu-tts,2027-01-01,mit,Speech synthesis,,,,,,License listed | Language evidence
 urdu,software,English-Urdu-Seq2Seq,https://github.com/zeeofficial01/English-Urdu-Seq2Seq,2026-12-29,,,,,,,,Language evidence
 urdu,model,qwen2.5-0.5b-urdu-english-cpt-sft,https://huggingface.co/12Danish/qwen2.5-0.5b-urdu-english-cpt-sft,2026-12-28,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-cpt,https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-cpt,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-en-chat,https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-en-chat-direct-v2,https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat-direct-v2,2026-12-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-en-chat-v2,https://huggingface.co/AhmedIbrahim491/qwen2.5-0.5b-urdu-en-chat-v2,2026-12-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
-urdu,model,qwen2.5-0.5b-urdu-en-cpt-sft,https://huggingface.co/ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft,2026-12-27,,,,,,,,Language evidence | Base model listed
+urdu,model,qwen2.5-0.5b-urdu-en-cpt-sft,https://huggingface.co/ahsanriaz8000/qwen2.5-0.5b-urdu-en-cpt-sft,2026-12-27,,,,,,,,Language evidence | Link responded | Base model listed
 urdu,model,roman-urdu-asr-qwen3-1.7b,https://huggingface.co/akhtargharsheen/roman-urdu-asr-qwen3-1.7b,2026-12-20,,Speech recognition,Roman,,,"Legacy-normalizer WER** for continuity: 26.51% (test), 12.61% (dev).",,Language evidence | Base model listed
 urdu,model,roman-urdu-asr-whisper-turbo,https://huggingface.co/akhtargharsheen/roman-urdu-asr-whisper-turbo,2026-12-21,,Speech recognition,Roman,,,"126 non-degenerate clips, whose WER worsens from 20.05% to 22.09% (+0.81 pp across all 573","faster-whisper (GPU use requires CUDA 12 libraries, e.g. `nvidia-cublas-cu12`/`nvidia-cudnn-cu12`).",Language evidence | Link responded | Base model listed
 urdu,model,lehja-pakistani-urdu-tts,https://huggingface.co/akifzeb/lehja-pakistani-urdu-tts,2027-01-01,mit,Speech synthesis,,,,,,License listed | Language evidence | Similar title | Base model listed
@@ -1074,7 +1089,7 @@ urdu,dataset,Urdu-Multi-Domain-Benchmark,https://huggingface.co/datasets/abdulla
 urdu,dataset,urdu-numbers-dates-names-asr,https://huggingface.co/datasets/abdullahnaeem1234/urdu-numbers-dates-names-asr,2026-12-16,cc-by-4.0,Speech recognition,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,urdu-english-parallel,https://huggingface.co/datasets/abdulrauf5121/urdu-english-parallel,2026-11-04,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,scriptshield-urdu-roman,https://huggingface.co/datasets/ahmadrrrtx/scriptshield-urdu-roman,2026-11-13,cc-by-nc-4.0,,Roman,,,,,License listed | Language evidence | Link responded
-urdu,dataset,urdu-tts-domain-eval-audio,https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio,2026-12-08,cc-by-nc-4.0,Speech synthesis,,,,,,License listed | Language evidence
+urdu,dataset,urdu-tts-domain-eval-audio,https://huggingface.co/datasets/aliJafar/urdu-tts-domain-eval-audio,2026-12-08,cc-by-nc-4.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,roman-urdu-technical-eval,https://huggingface.co/datasets/awaisjatoi678/roman-urdu-technical-eval,2026-10-09,mit,,Roman,,,,,License listed | Language evidence | Link responded
 urdu,dataset,roman-urdu-cs-asr,https://huggingface.co/datasets/Azizkhan22/roman-urdu-cs-asr,2026-12-13,cc-by-4.0,Speech recognition,Roman,,,,,License listed | Language evidence | Link responded
 urdu,dataset,umaq-urdu-corpus,https://huggingface.co/datasets/Cauchemardevie/umaq-urdu-corpus,2026-10-09,,,,,,,,Language evidence
@@ -1083,8 +1098,8 @@ urdu,dataset,open-urdu-datasets,https://huggingface.co/datasets/Daniyal643/open-
 urdu,dataset,pocket-tts-urdu-data,https://huggingface.co/datasets/Diksha-xvg/pocket-tts-urdu-data,2026-12-29,cc-by-4.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,NUST-UHWR-Urdu-Handwriting,https://huggingface.co/datasets/dronefreak/NUST-UHWR-Urdu-Handwriting,2026-12-23,cc-by-4.0,OCR,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,roman-urdu-safety-parity,https://huggingface.co/datasets/EmanAslam221522/roman-urdu-safety-parity,2026-10-05,cc-by-4.0,,Roman,,,,,License listed | Language evidence | Link responded
-urdu,dataset,frontier-models-urdu-evaluation,https://huggingface.co/datasets/fareedmughal/frontier-models-urdu-evaluation,2026-10-18,apache-2.0,,,,,,,License listed | Language evidence
-urdu,dataset,plaintext-wikipedia-full-urdu,https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-urdu,2026-10-14,cc-by-sa-4.0,,,,,,,License listed | Language evidence
+urdu,dataset,frontier-models-urdu-evaluation,https://huggingface.co/datasets/fareedmughal/frontier-models-urdu-evaluation,2026-10-18,apache-2.0,,,,,,,License listed | Language evidence | Link responded
+urdu,dataset,plaintext-wikipedia-full-urdu,https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-urdu,2026-10-14,cc-by-sa-4.0,,,,,,,License listed | Language evidence | Link responded
 urdu,dataset,urdu_finepdfs,https://huggingface.co/datasets/humair025/urdu_finepdfs,2025-09-25,apache-2.0,,,119778,,,,License listed | Language evidence
 urdu,dataset,aisha-urdu-voice-clips,https://huggingface.co/datasets/imtiyaz517/aisha-urdu-voice-clips,2026-10-02,,,,,,,,Language evidence
 urdu,dataset,pak_roman_urdu_hate_speech,https://huggingface.co/datasets/junaid008/pak_roman_urdu_hate_speech,2026-12-09,mit,Text classification,Roman,,,,,License listed | Language evidence
@@ -1119,7 +1134,7 @@ urdu,dataset,roman-urdu-tailor-workorders,https://huggingface.co/datasets/rehana
 urdu,dataset,urdu-meaning-preservation-eval,https://huggingface.co/datasets/safiaa02/urdu-meaning-preservation-eval,2026-10-22,apache-2.0,,,,,,,License listed | Language evidence
 urdu,dataset,karachi-urdu,https://huggingface.co/datasets/shammadahmed/karachi-urdu,2026-12-14,,,,,,,,Language evidence
 urdu,dataset,Urdu-Instruct-News-Category-Classification,https://huggingface.co/datasets/sohebkh13/Urdu-Instruct-News-Category-Classification,2026-10-16,,Text classification,,111861,,,,Language evidence | Link responded
-urdu,dataset,urdu-synthetic-stuttering-speech,https://huggingface.co/datasets/Speech-itu/urdu-synthetic-stuttering-speech,2026-11-23,,,,,,,,Language evidence
+urdu,dataset,urdu-synthetic-stuttering-speech,https://huggingface.co/datasets/Speech-itu/urdu-synthetic-stuttering-speech,2026-11-23,,,,,,,,Language evidence | Link responded
 urdu,dataset,urdu-conversational-speech,https://huggingface.co/datasets/SpeechDataAI/urdu-conversational-speech,2026-10-10,,,,,,,,Language evidence | Link responded
 urdu,dataset,roman_urdu_negation_blindspot,https://huggingface.co/datasets/Tajwer/roman_urdu_negation_blindspot,2026-09-23,apache-2.0,,Roman,,,,,License listed | Language evidence
 urdu,dataset,coco-urdu,https://huggingface.co/datasets/umairhassan02/coco-urdu,2026-12-27,cc-by-4.0,,,,,,,License listed | Language evidence | Link responded | Similar title
@@ -1131,7 +1146,7 @@ urdu,dataset,roman-urdu-parl-clean,https://huggingface.co/datasets/zaltahir/roma
 urdu,dataset,urdu-speech-transcripts-roman,https://huggingface.co/datasets/zaltahir/urdu-speech-transcripts-roman,2026-11-24,cc-by-4.0,,Roman,,,,,License listed | Language evidence | Link responded
 urdu,dataset,roman-urdu-corpus,https://huggingface.co/datasets/Zeeshan-09/roman-urdu-corpus,2026-12-16,,,Roman,,,,,Language evidence
 urdu,model,qwen2.5-0.5b-urdu,https://huggingface.co/dawud-khan/qwen2.5-0.5b-urdu,2026-12-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
-urdu,model,urdu-qwen2.5-0.5b-instruct,https://huggingface.co/Esha2006/urdu-qwen2.5-0.5b-instruct,2026-12-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
+urdu,model,urdu-qwen2.5-0.5b-instruct,https://huggingface.co/Esha2006/urdu-qwen2.5-0.5b-instruct,2026-12-27,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
 urdu,model,qwen2.5-7b-urdu-crime-classification-lora,https://huggingface.co/farahadeeba/qwen2.5-7b-urdu-crime-classification-lora,2026-12-27,apache-2.0,Text classification | Text generation,,,,,,License listed | Language evidence | Base model listed | Possible derivative
 urdu,model,qwen2.5-0.5b-urdu-cpt-sft,https://huggingface.co/faseeh45345/qwen2.5-0.5b-urdu-cpt-sft,2026-12-28,apache-2.0,Text generation,,,,,,License listed | Language evidence | Similar title | Base model listed
 urdu,model,waraq-urdu-ocr,https://huggingface.co/Hami23/waraq-urdu-ocr,2026-12-23,apache-2.0,OCR,,,,,,License listed | Language evidence | Link responded | Base model listed
@@ -1152,7 +1167,7 @@ urdu,model,qwen2.5-0.5b-urdu-sft-no-cpt,https://huggingface.co/LaibaRiaz56/qwen2
 urdu,model,roman-urdu-scam-detector,https://huggingface.co/laraibs297/roman-urdu-scam-detector,2026-12-22,,Text classification,Roman,,,,,Language evidence | Link responded | Base model listed
 urdu,model,pg-ocr-urdu-large-v1,https://huggingface.co/loay/pg-ocr-urdu-large-v1,2026-12-26,apache-2.0,OCR,,,,"Strongest pure-CPU Urdu accuracy:** Achieves `1.21%` median CER / `1.74%` micro CER / `5.64%` WER without needing a GPU. For a smaller `21.6 MB` option, see [`loay/pg-ocr-urdu-v1`](https://huggingface.co/loay/pg-ocr-urdu-v1).",,License listed | Language evidence
 urdu,model,pg-ocr-urdu-v1,https://huggingface.co/loay/pg-ocr-urdu-v1,2026-12-26,apache-2.0,OCR,,,,,,License listed | Language evidence | Link responded
-urdu,model,qwen2.5-0.5b-urdu-cpt,https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-cpt,2026-12-24,cc-by-nc-sa-4.0,Text generation,,,,,,License listed | Language evidence | Similar title | Base model listed
+urdu,model,qwen2.5-0.5b-urdu-cpt,https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-cpt,2026-12-24,cc-by-nc-sa-4.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-english-chat,https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat,2026-12-24,cc-by-nc-sa-4.0,Text generation,,,,,,License listed | Language evidence | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-english-chat-lora,https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat-lora,2026-12-24,cc-by-nc-sa-4.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed | Possible derivative
 urdu,model,qwen2.5-0.5b-urdu-english-chat-onnx,https://huggingface.co/m-faizananwar/qwen2.5-0.5b-urdu-english-chat-onnx,2026-12-24,cc-by-nc-sa-4.0,Text generation,,,,,,License listed | Language evidence | Link responded | Base model listed
@@ -1174,9 +1189,10 @@ urdu,model,urdu-streaming-asr,https://huggingface.co/prog-naveed/urdu-streaming-
 urdu,model,roman-urdu-sentiment-mmbert-rusad,https://huggingface.co/ProximaAI/roman-urdu-sentiment-mmbert-rusad,2026-12-31,mit,Sentiment analysis | Text classification,Roman,,,,,License listed | Language evidence | Link responded | Base model listed
 urdu,model,roman-urdu-sentiment-mmbert-uci20k,https://huggingface.co/ProximaAI/roman-urdu-sentiment-mmbert-uci20k,2026-12-31,mit,Sentiment analysis | Text classification,Roman,,,,,License listed | Language evidence | Link responded | Base model listed
 urdu,model,roman-urdu-transliterator,https://huggingface.co/qmmughal/roman-urdu-transliterator,2026-12-24,cc-by-sa-4.0,Translation,Roman,,,"Ignoring Urdu punctuation, v2 CER is 0.042 and v3 CER is 0.026. The references do not always punctuate like the Roman input.",,License listed | Language evidence
-urdu,model,urdu-author-attribution,https://huggingface.co/qmmughal/urdu-author-attribution,2026-12-22,cc-by-sa-4.0,Text classification,,,,"Frozen test: 87.68% top-1 accuracy, macro-F1 82.69%** (test split, never used for model selection; only the softmax temperature was tuned, on validation).",,License listed | Language evidence
+urdu,model,urdu-author-attribution,https://huggingface.co/qmmughal/urdu-author-attribution,2026-12-22,cc-by-sa-4.0,Text classification,,,,"Frozen test: 87.68% top-1 accuracy, macro-F1 82.69%** (test split, never used for model selection; only the softmax temperature was tuned, on validation).",,License listed | Language evidence | Link responded
 urdu,model,urdu-author-transformer,https://huggingface.co/qmmughal/urdu-author-transformer,2026-12-24,cc-by-sa-4.0,Text classification,,,,,,License listed | Language evidence
-urdu,model,urdu-bpe-tokenizer,https://huggingface.co/qmmughal/urdu-bpe-tokenizer,2026-12-22,cc-by-sa-4.0,Tokenization,,,,,,License listed | Language evidence | Similar title
+urdu,model,urdu-bpe-tokenizer,https://huggingface.co/qmmughal/urdu-bpe-tokenizer,2026-12-22,cc-by-sa-4.0,Tokenization,,,,,,License listed | Language evidence | Link responded | Similar title
+urdu,model,urdu-diacritizer,https://huggingface.co/qmmughal/urdu-diacritizer,2027-01-01,cc-by-sa-4.0,,,,,,,License listed | Language evidence
 urdu,model,urdu-etymology-classifier,https://huggingface.co/qmmughal/urdu-etymology-classifier,2026-12-22,cc-by-sa-4.0,Text classification,,,,"Frozen test: 71.83% accuracy, macro-F1 68.86%** (test split, never used for model selection; only the softmax temperature was tuned, on validation).",,License listed | Language evidence
 urdu,model,urdu-topic-classifier,https://huggingface.co/qmmughal/urdu-topic-classifier,2026-12-26,cc-by-sa-4.0,Text classification,,,,"Input:** the article title and text joined as `title + "" ۔ "" + text`, or just the text. Plain text alone scores about the same (test accuracy 94.77%).",,License listed | Language evidence
 urdu,model,qwen2.5-0.5b-urdu-cpt-sft,https://huggingface.co/saad5012/qwen2.5-0.5b-urdu-cpt-sft,2026-12-27,cc-by-sa-4.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
@@ -1188,7 +1204,7 @@ urdu,model,qwen2.5-0.5b-urdu-sft-direct,https://huggingface.co/Saadktk/qwen2.5-0
 urdu,model,Guftagu-Qwen2.5-0.5B-Urdu-English,https://huggingface.co/salarkhannn/Guftagu-Qwen2.5-0.5B-Urdu-English,2026-12-21,,Text generation,,,,,,Language evidence | Link responded | Base model listed
 urdu,model,urdu-news-classifier,https://huggingface.co/shace/urdu-news-classifier,2026-12-25,apache-2.0,Text classification,,,,"Per-class F1: business 0.980, entertainment 0.971, science_tech 0.920, sports 0.992",,License listed | Language evidence | Base model listed
 urdu,model,mbfa-urdu,https://huggingface.co/Tabahi/mbfa-urdu,2026-12-29,agpl-3.0,,,,,,,License listed | Language evidence | Link responded
-urdu,model,qwen2.5-0.5b-urdu-cpt,https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-cpt,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Similar title | Base model listed
+urdu,model,qwen2.5-0.5b-urdu-cpt,https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-cpt,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-en-chat,https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-en-chat,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Link responded | Similar title | Base model listed
 urdu,model,qwen2.5-0.5b-urdu-en-sft-direct,https://huggingface.co/tuahashaikh/qwen2.5-0.5b-urdu-en-sft-direct,2026-12-23,apache-2.0,Text generation,,,,,,License listed | Language evidence | Base model listed
 urdu,model,roman-urdu-sentiment-xlmr,https://huggingface.co/tufanalkhuruj/roman-urdu-sentiment-xlmr,2026-12-23,mit,Sentiment analysis | Text classification,Roman,,,,,License listed | Language evidence | Base model listed
@@ -1253,12 +1269,12 @@ balochi,software,balochi-sentiment-nlp-streamlit,https://github.com/s23bsds002-b
 balochi,software,balochi-sentiment-streamlit,https://github.com/s23bsds002-boop/balochi-sentiment-streamlit,2026-11-02,,Sentiment analysis,,,,,,Language evidence | Link responded
 balochi,software,'-Balochi-NLP-Studio,https://github.com/s23bsit002-beep/-Balochi-NLP-Studio,2026-11-07,,,,,,,,Language evidence
 balochi,software,Balochi_Dictonary_plus_translator,https://github.com/s24bsit044-crypto/Balochi_Dictonary_plus_translator,2026-11-26,,Translation,,,,,,Language evidence | Link responded
-balochi,software,sk-balochi-ai-suite,https://github.com/sbalochwrites-ops/sk-balochi-ai-suite,2026-11-02,,,,,,,,Language evidence
+balochi,software,sk-balochi-ai-suite,https://github.com/sbalochwrites-ops/sk-balochi-ai-suite,2026-11-02,,,,,,,,Language evidence | Link responded
 balochi,software,balochi-speech-recognition,https://github.com/shahmeer-90/balochi-speech-recognition,2026-11-14,,Speech recognition,,,,,,Language evidence
 balochi,model,omni-asr-llm-7b-balochi-cv25FT,https://huggingface.co/Ahmad990/omni-asr-llm-7b-balochi-cv25FT,2026-06-22,,Speech recognition | Language modeling,,,,,,Language evidence
 balochi,model,balochi-tts-omnivoice,https://huggingface.co/AhmedRafiq/balochi-tts-omnivoice,2026-11-14,,Speech synthesis,,,,,,Language evidence | Link responded | Similar title | Base model listed
 balochi,model,Balochi-TTS-Three-Speakers,https://huggingface.co/Aynkader/Balochi-TTS-Three-Speakers,2026-07-11,apache-2.0,Speech synthesis,,,,,,License listed | Language evidence
-balochi,model,balochi-whisper-stt,https://huggingface.co/Aynkader/balochi-whisper-stt,2026-07-05,,Speech recognition,,,,,,Language evidence
+balochi,model,balochi-whisper-stt,https://huggingface.co/Aynkader/balochi-whisper-stt,2026-07-05,,Speech recognition,,,,,,Language evidence | Link responded
 balochi,model,balochi-whisper-small-v3,https://huggingface.co/bakhtawar123/balochi-whisper-small-v3,2026-11-21,,Speech recognition,,,,Overall: **WER 54.42% / CER 26.73%,,Language evidence | Similar title
 balochi,model,balochi-whisper-small-v3,https://huggingface.co/Bakhteyar/balochi-whisper-small-v3,2026-09-26,,Speech recognition,,,,Overall: **WER 54.42% / CER 26.73%,,Language evidence | Link responded | Similar title
 balochi,model,omnivoice-balochi_TTS_v1,https://huggingface.co/Bakhteyar/omnivoice-balochi_TTS_v1,2026-10-01,,Speech synthesis,,,,,,Language evidence
@@ -1283,7 +1299,7 @@ balochi,model,balochi-tts-omnivoice,https://huggingface.co/Muh340/balochi-tts-om
 balochi,model,balochi-ocr-lora,https://huggingface.co/Nawal42/balochi-ocr-lora,2026-10-22,,OCR | Text generation,,,,,,Language evidence | Link responded | Base model listed | Possible derivative
 balochi,model,balochi-ocr-merged,https://huggingface.co/Nawal42/balochi-ocr-merged,2026-10-25,apache-2.0,OCR,,,,,,License listed | Language evidence | Base model listed
 balochi,model,vits-bcc_arab-mms-graphemes,https://huggingface.co/OpenVoiceOS-Model-Exports/vits-bcc_arab-mms-graphemes,2026-11-16,cc-by-nc-4.0,Speech synthesis,,,,,,License listed | Language evidence
-balochi,model,vits-bcc_latn-mms-graphemes,https://huggingface.co/OpenVoiceOS-Model-Exports/vits-bcc_latn-mms-graphemes,2026-11-16,cc-by-nc-4.0,Speech synthesis,,,,,,License listed | Language evidence
+balochi,model,vits-bcc_latn-mms-graphemes,https://huggingface.co/OpenVoiceOS-Model-Exports/vits-bcc_latn-mms-graphemes,2026-11-16,cc-by-nc-4.0,Speech synthesis,,,,,,License listed | Language evidence | Link responded
 balochi,model,gpt2-balochi,https://huggingface.co/rashidiqra/gpt2-balochi,2026-11-08,,Text generation,,,,,,Language evidence | Similar title
 balochi,model,gpt2-balochi,https://huggingface.co/sajida12/gpt2-balochi,2026-11-14,mit,Text generation,,,,,,License listed | Language evidence | Similar title
 balochi,model,balochi-ocr-trocr,https://huggingface.co/shah-bakhsh/balochi-ocr-trocr,2026-06-12,,OCR,,,,,,Language evidence
